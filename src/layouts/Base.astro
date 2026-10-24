@@ -65,6 +65,7 @@ const nav = [
       name: 'Industrial construction services',
       itemListElement: serviceGroups.flatMap((g) => g.services).map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.name, url: new URL(`/services/${s.slug}/`, Astro.site).href } })),
     },
+    taxID: company.gst,
     sameAs: [company.googleProfile, company.googleKg, company.indiamart],
   })} />
   {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", ...s })} />)}
@@ -172,7 +173,7 @@ const nav = [
         <a href={company.googleProfile} target="_blank" rel="noopener">⭐ Google Business Profile</a>
       </div>
     </div>
-    <div class="wrap copy">© {new Date().getFullYear()} {company.name}. All rights reserved.</div>
+    <div class="wrap copy">© {new Date().getFullYear()} {company.name}. All rights reserved. · GSTIN {company.gst} · <a href={company.indiamart} target="_blank" rel="noopener">IndiaMART</a></div>
   </footer>
 
   <div class="mobile-bar">

@@ -21,7 +21,8 @@ export const company = {
   // Google Business Profile (owner shared 14 Oct 2026) and other official listings
   googleProfile: 'https://share.google/4s6v9Az60OgH4YRtl',
   googleKg: 'https://www.google.com/search?kgmid=/g/11x7qm2rwj',
-  indiamart: 'https://m.indiamart.com/jay-ambeengineering-works',
+  indiamart: 'https://www.indiamart.com/jay-ambeengineering-works/',
+  gst: '24AGTPP0195L1ZS',   // GSTIN, verified on the IndiaMART listing
   mapEmbed: 'https://www.google.com/maps?q=' + encodeURIComponent('Jay Ambe Engineering Works, A/27 Nilkhant Society, Nandesari, Vadodara') + '&output=embed',
 };
 

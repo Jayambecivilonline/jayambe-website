@@ -40,7 +40,7 @@ Supporting pages (About, Projects, Safety, Careers) end with the Phase 4 CTA ban
 - Optional later: total number of projects and total workforce size
 - Final list of services
 - Phone +91 73835 03062 and address A/27 Nilkhant Society, Nandesari, Vadodara: **confirmed by owner (14 Oct 2026)**
-- GST number
+- GST number: **24AGTPP0195L1ZS** (verified on IndiaMART, 24 Oct 2026); shown in the footer and as `taxID` in schema
 
 ## SEO pages
 - **Service pages** `/services/<slug>/`: content lives in `src/data/servicePages.ts` (one entry per service, with slugs matching `serviceGroups` in `site.ts`). Template: `src/pages/services/[slug].astro`.
