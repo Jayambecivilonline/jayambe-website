@@ -107,3 +107,11 @@ Supporting pages (About, Projects, Safety, Careers) end with the Phase 4 CTA ban
 - Owner asked for warehouse / shed / industrial construction / road / floor pages for Vadodara, Karjan, Dahej, Manjusar, Savli, Makarpura and Por. Built **24 pages** at `/<town>/<service>/` (towns: karjan, por, dahej, manjusar, savli, makarpura; services: warehouse-construction, industrial-shed-construction, road-construction, industrial-flooring). Content: `src/data/townPages.ts`; template: `src/pages/[town]/[service].astro`.
 - "Industrial construction in <town>" is the existing `/locations/<town>/` page, so it isn't repeated. New location pages: **Karjan** (past client Belex) and **Por** (no client there; "Our work nearby" only). Vadodara is covered by the `/vadodara/` keyword pages.
 - Each town page has a unique title, description, H1, local intro and 3 local FAQs. The town context and service scope are shared. `/<town>/` redirects to `/locations/<town>/`; add any new town folder to `folders` in `astro.config.mjs`.
+
+## Precast facts and strategy follow-up (owner, 24 Oct 2026)
+- **Precast walls (confirmed):** heights 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 20 ft; 50 mm panels; 150 × 150 mm columns; M15 and M25 concrete; fixed and **folding (movable)** walls; **from ₹65/sq ft** (OK to show); about 20 poles a day; plant at **Bhatpur, Sankheda** (not in Vadodara city); sold for Vadodara, transport extra outside Vadodara. **We do NOT make gates.** Panel length and plant capacity not given.
+- The precast service page (`product` field in `servicePages.ts`) shows a spec table, the "from" price, a WhatsApp "get price" button and Product schema with an INR offer. The readymade wall keyword page uses the `note` field for its price line.
+- **Chemical plant civil works confirmed** (foundations, pipe racks, trenches, dyke walls, tank foundations, ETP civil, acid-resistant lining): `/vadodara/chemical-plant-civil-works/`.
+- Waghodia added to town pages (no client there; "Our work nearby" only).
+- Vipulbhai is **not** to be shown as author of guides (the existing company byline that names him as founder is fine).
+- Strategy doc (claude.ai): Vadodara SEO Strategy, upgraded, 24 Oct 2026. Still needed from owner: 3–5 projects with photos, office map pin and hours, links to existing directory listings.

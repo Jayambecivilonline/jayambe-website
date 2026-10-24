@@ -20,6 +20,7 @@ export type KeywordPage = {
   service: string;          // parent service slug
   guides: string[];         // related guide slugs
   related: string[];        // related keyword page slugs
+  note?: string;            // replaces the default "we don't publish rates" line (only owner-confirmed prices)
 };
 
 export const keywordPages: KeywordPage[] = [
@@ -438,7 +439,7 @@ export const keywordPages: KeywordPage[] = [
     ],
     scope: [
       'Site survey, levelling and plot preparation',
-      'Precast compound wall and gate',
+      'Precast compound wall around the plot',
       'Factory shed or PEB building with foundations',
       'Industrial floor, office and utility rooms',
       'Internal roads, parking and storm water drainage',
@@ -771,24 +772,24 @@ export const keywordPages: KeywordPage[] = [
     keyword: 'readymade compound wall in Vadodara',
     topic: 'readymade compound walls',
     title: 'Readymade Compound Wall in Vadodara | Own Precast Plant',
-    description: 'Readymade (precast) compound walls in Vadodara, made at our own precast plant and installed on your factory, plot or farm boundary. Free site visit.',
+    description: 'Readymade (precast) compound walls in Vadodara from our own plant: 6 to 20 ft high, fixed or folding, from ₹65/sq ft, installed by our crew.',
     h1: 'Readymade Compound Walls in Vadodara, From Our Own Precast Plant',
     eyebrow: 'Readymade walls · Precast',
     hooks: [
-      'Made at our own precast plant, not bought from a trader',
-      'Installed on your site, with no masonry or plaster mess',
-      'For factories, GIDC plots, warehouses, farms and open land',
+      'Made at our own precast plant at Bhatpur, Sankheda, not bought from a trader',
+      'Heights from 6 ft to 20 ft, fixed or folding, starting from ₹65 per sq ft',
+      'Installed by our crew, about 20 poles a day, with no masonry or plaster mess',
     ],
     intro: [
       'A readymade compound wall (also called a precast wall) is made of concrete columns and panels cast in a factory, then brought to site and slotted together. It is quick to install, consistent in quality and keeps your plot clean. It is a popular choice for securing industrial plots, warehouses and open land around Vadodara.',
-      'Jay Ambe Engineering Works owns a precast compound wall plant. We cast the columns and panels ourselves, deliver them and install them on your boundary. You deal with the maker directly, which means one point of responsibility for quality, delivery and installation.',
+      'Jay Ambe Engineering Works owns a precast compound wall plant at Bhatpur, Sankheda. We cast 50 mm panels and 150 × 150 mm columns there, deliver them and install them on your boundary. You deal with the maker directly, which means one point of responsibility for quality, delivery and installation.',
     ],
     scope: [
       'Precast columns and panels from our own plant',
       'Site survey and boundary marking',
       'Column pits and foundations',
       'Installation of columns and panels',
-      'Gates and gate openings',
+      'Fixed walls, and folding walls that can be moved later',
       'Walls for factories, GIDC plots, warehouses, farms and land',
     ],
     decides: [
@@ -807,12 +808,15 @@ export const keywordPages: KeywordPage[] = [
       { q: 'Do you make readymade compound walls in Vadodara?', a: 'Yes. We own a precast plant and make the columns and panels ourselves, then install them.' },
       { q: 'Is a readymade wall the same as a precast wall?', a: 'Yes. Both mean a wall made from factory-cast concrete columns and panels.' },
       { q: 'Is it faster than a brick wall?', a: 'Usually yes, because there is no masonry, plaster or curing on site. Our precast vs brick guide compares them.' },
-      { q: 'What is the price per running foot?', a: 'It depends on height, ground, length and distance. We quote after a free site visit.' },
+      { q: 'What is the price of a readymade compound wall?', a: 'Starting from ₹65 per sq ft. The final price depends on height, length, ground and location; outside Vadodara, transport is extra.' },
+      { q: 'What heights do you make?', a: '6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18 and 20 ft, with 50 mm panels and 150 × 150 mm columns.' },
+      { q: 'Do you make gates?', a: 'No. We supply and install the wall; gates are arranged separately.' },
       { q: 'Do you install walls for farms and open land too?', a: 'Yes, as well as factories, GIDC plots and warehouses.' },
     ],
     service: 'precast-compound-wall',
     guides: ['precast-compound-wall-vs-brick-wall'],
     related: ['gidc-factory-construction', 'warehouse-construction', 'new-plant-construction'],
+    note: 'Readymade compound walls start from ₹65 per sq ft. The final price depends on height, length, ground and location (transport extra outside Vadodara). You get an exact quote after a free site visit.',
   },
 
   // ---------------- MEP ----------------
@@ -1110,5 +1114,56 @@ export const keywordPages: KeywordPage[] = [
     service: 'epc',
     guides: ['before-starting-industrial-project-vadodara', 'turnkey-vs-item-rate-contract'],
     related: ['gidc-factory-construction', 'plant-expansion', 'industrial-building-contractor'],
+  },
+  // owner confirmed this scope (24 Oct 2026): foundations, pipe racks, trenches, dyke walls, tank foundations, ETP civil, acid lining
+  {
+    slug: 'chemical-plant-civil-works',
+    keyword: 'chemical plant civil contractor Vadodara',
+    topic: 'chemical plant civil works',
+    title: 'Chemical Plant Civil Contractor in Vadodara | Jay Ambe',
+    description: 'Civil works inside chemical plants in Vadodara: equipment and tank foundations, pipe racks, trenches, dyke walls, ETP civil and acid lining, under permit.',
+    h1: 'Civil Works for Chemical Plants in Vadodara',
+    eyebrow: 'Chemical plants · Civil works',
+    hooks: [
+      'Tank and equipment foundations, pipe racks, trenches and dyke walls',
+      'ETP civil structures and acid-resistant lining',
+      'Done inside running plants, under your permit-to-work system',
+    ],
+    intro: [
+      'Civil work in a chemical plant is different from civil work anywhere else. Concrete has to resist spills and fumes, dyke walls have to hold a tank’s contents if it fails, and every pit and trench is dug beside live lines. Most of it happens while the plant keeps producing.',
+      'Chemical plants have been our main clients since 1996: Sicgil India, Gulbrandsen Chemicals, Nexcel Chemicals and many units in Nandesari, Padra and Dahej. We build the civil works these plants need, to your consultant’s design, with our own crew working under your permit system.',
+    ],
+    scope: [
+      'Equipment and machine foundations',
+      'Storage tank foundations and ring beams',
+      'Dyke (bund) walls around tank farms',
+      'Pipe rack foundations and steel',
+      'Cable and pipe trenches',
+      'ETP civil structures: tanks, channels and pump pits',
+      'Acid-resistant lining for floors, drains and pits',
+      'Process and utility buildings',
+    ],
+    decides: [
+      { h: 'Design for the chemicals', p: 'What the concrete will meet (acids, solvents, alkalis, heat) decides the lining, coatings and concrete details. Your consultant specifies it; we build to it.' },
+      { h: 'Containment', p: 'Dyke walls and tank pits must hold what they are designed to hold, without leaks at joints and pipe crossings. Detailing and workmanship matter more than size.' },
+      { h: 'Working beside live process', p: 'Permits, gas testing, isolation and hand digging near live lines decide both safety and pace.' },
+      { h: 'Coordination with steel and piping', p: 'Foundations, anchor bolts, sleeves and trenches must match the steel and piping drawings. One team for all three avoids rework.' },
+    ],
+    mistakes: [
+      'Ordinary concrete and joints where acid or solvent will reach',
+      'Pipe crossings through dyke walls left unsealed',
+      'Digging near live lines without locating them first',
+      'Civil, steel and piping by different contractors, with nobody checking the interfaces',
+    ],
+    faqs: [
+      { q: 'Do you do civil works inside running chemical plants?', a: 'Yes. Most of our clients are running chemical plants, and we work under their permit-to-work system with trained supervisors.' },
+      { q: 'Do you build dyke walls around tank farms?', a: 'Yes, along with tank foundations and ring beams, to your consultant’s design.' },
+      { q: 'Do you do ETP civil works?', a: 'Yes: ETP tanks, channels and pump pits, built to the process designer’s drawings.' },
+      { q: 'Do you do acid-resistant lining?', a: 'Yes, for floors, drains and pits where the design calls for it.' },
+      { q: 'Which chemical plants have you worked for?', a: 'Sicgil India, Gulbrandsen Chemicals and Nexcel Chemicals are running clients; our full list is on the clients page.' },
+    ],
+    service: 'civil-works',
+    guides: ['excavation-foundations-industrial-plants', 'machine-foundation-construction-guide'],
+    related: ['equipment-foundation', 'pipe-rack-fabrication', 'storage-tank-erection'],
   },
 ];

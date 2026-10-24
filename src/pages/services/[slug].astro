@@ -68,7 +68,14 @@ const checklist = [
   'Will one team handle the trades around this job, or will you manage several contractors?',
 ];
 
+const product = page.product;
+const waQuote = product ? 'https://wa.me/917383503062?text=' + encodeURIComponent(product.whatsapp) : company.whatsapp;
 const schema = [
+  ...(product ? [{ '@type': 'Product', name, description: page.description, url, image: new URL('/logo.png', Astro.site).href,
+    brand: { '@type': 'Brand', name: company.name },
+    offers: { '@type': 'Offer', priceCurrency: 'INR', price: product.priceFrom, availability: 'https://schema.org/InStock', url,
+      priceSpecification: { '@type': 'UnitPriceSpecification', price: product.priceFrom, priceCurrency: 'INR', unitText: product.priceUnit },
+      seller: { '@id': new URL('#business', Astro.site).href } } }] : []),
   { '@type': 'Service', name, serviceType: name, description: page.description, areaServed: 'Gujarat, India', url,
     provider: { '@type': 'GeneralContractor', name: company.name, telephone: company.phone, url: Astro.site?.href } },
   { '@type': 'FAQPage', mainEntity: allFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -90,7 +97,7 @@ const schema = [
       <ul class="hooks">{page.hooks.map((h) => <li>{h}</li>)}</ul>
       <div class="btn-row">
         <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
-        <a href={company.whatsapp} class="btn btn-ghost" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+        <a href={waQuote} class="btn btn-ghost" target="_blank" rel="noopener">💬 {product ? 'WhatsApp for Price' : 'WhatsApp Us'}</a>
       </div>
     </div>
   </section>
@@ -139,6 +146,29 @@ const schema = [
       <p class="trust">{YEARS} years in Gujarat since {FOUNDED} · 25+ industrial clients, including {clients.join(' and ')} · 0 safety incidents · <a href="/clients/">See our clients →</a></p>
     </div>
   </section>
+
+  {product && (
+    <section class="section spec-sec">
+      <div class="wrap two">
+        <div>
+          <span class="eyebrow">Sizes and specifications</span>
+          <h2>{name}: sizes, specifications and price</h2>
+          <table class="spec">
+            <tbody>{product.specs.map((r) => <tr><th>{r.k}</th><td>{r.v}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <div class="card price">
+          <span class="from">Starting from</span>
+          <b>₹{product.priceFrom}<small> / {product.priceUnit}</small></b>
+          <p>{product.priceNote}</p>
+          <div class="btn-row">
+            <a href={waQuote} class="btn btn-primary" target="_blank" rel="noopener">💬 Get a price on WhatsApp</a>
+            <a href={company.phoneHref} class="btn btn-outline">📞 {company.phone}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- Phase 2: the new way to see it + scope -->
   <section class="section alt">
@@ -293,4 +323,12 @@ const schema = [
   .chips a { border: 1px solid var(--line); border-radius: 4px; padding: 10px 16px; text-decoration: none; color: var(--navy); font-weight: 600; }
   .chips a:hover { border-color: var(--accent); }
   @media (max-width: 900px) { .wrong, .two, .compare { grid-template-columns: 1fr; } }
+  .spec { width: 100%; border-collapse: collapse; margin-top: 16px; }
+  .spec th, .spec td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #DCE6F2; vertical-align: top; }
+  .spec th { width: 42%; color: var(--navy); font-weight: 600; background: var(--tint); }
+  .price { border-top: 4px solid var(--accent); text-align: center; }
+  .price .from { display: block; font-weight: 600; color: var(--orange); text-transform: uppercase; letter-spacing: .08em; font-size: 13px; }
+  .price b { display: block; font-family: var(--head); font-size: 64px; line-height: 1.1; color: var(--navy); margin: 6px 0 10px; }
+  .price b small { font-size: 24px; font-weight: 600; }
+  .price .btn-row { justify-content: center; margin-top: 18px; }
 </style>

@@ -89,7 +89,7 @@ export const serviceSeo: Record<string, ServiceSeo> = {
   'precast-compound-wall': {
     keyword: 'precast compound wall in Vadodara',
     about: [
-      'We make precast compound walls at our own precast plant and install them across Vadodara and Gujarat. They suit factories, warehouses, industrial plots and project sites where you need the boundary up quickly.',
+      'We make precast compound walls at our own precast plant at Bhatpur, Sankheda, and install them across Vadodara. Walls come in heights from 6 ft to 20 ft, with 50 mm panels and 150 × 150 mm columns, starting from ₹65 per sq ft. They suit factories, GIDC plots, warehouses, farms and project sites where you need the boundary up quickly.',
       'Because panels are cast in the factory, quality is consistent and there is no masonry or curing on your site. Read our guide comparing precast compound walls with brick walls.',
     ],
     areas: ['vadodara', 'manjusar', 'savli', 'halol', 'waghodia', 'padra'],

@@ -100,7 +100,7 @@ const schema = [
       <span class="eyebrow">Quality and cost</span>
       <h2>What decides the quality and cost of {page.topic}</h2>
       <div class="grid g2">{page.decides.map((d) => <div class="card dcard"><h3>{d.h}</h3><p>{d.p}</p></div>)}</div>
-      <p class="note">We don’t publish rates per sq ft or per metre, because a price without these details is not comparable. You get an exact, itemised quote after a free site visit.</p>
+      <p class="note">{page.note ?? 'We don’t publish rates per sq ft or per metre, because a price without these details is not comparable. You get an exact, itemised quote after a free site visit.'}</p>
     </div>
   </section>
 

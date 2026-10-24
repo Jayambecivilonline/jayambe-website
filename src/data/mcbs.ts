@@ -36,9 +36,9 @@ export const mcbs: Mcb[] = [
     highlight: 'Precast Walls, Made in Our Own Plant.',
     hooks: [
       'Wall panels cast at our own precast plant, so quality stays consistent',
-      'Delivered and installed on your site by our own team',
-      'Much faster than building brick-and-plaster walls on site',
-      'For factories, warehouses, industrial plots and project sites, with a free site visit and quote',
+      'Heights from 6 ft to 20 ft, fixed or folding, starting from ₹65 per sq ft',
+      'Installed by our own team, about 20 poles a day',
+      'For factories, GIDC plots, warehouses and farms, with a free site visit and quote',
     ],
     cta: { label: 'Get a Compound Wall Quote', href: '/contact/?service=Precast%20Compound%20Walls#site-visit' },
     image: '/illustrations/precast-wall.svg',

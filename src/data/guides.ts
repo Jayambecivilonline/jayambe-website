@@ -63,11 +63,11 @@ export const guides: Guide[] = [
       { h: 'Speed', p: 'Precast panels are cast in a factory and installed on site, so there is no masonry, plastering or curing on your plot. A brick wall is built and cured on site, course by course.' },
       { h: 'Quality and consistency', p: 'Factory casting gives consistent panels. Brick wall quality depends on the masons and the supervision on site.' },
       { h: 'Labour and site management', p: 'Precast needs a small installation team for a short time. Brick needs masons, material storage and water on site for weeks.' },
-      { h: 'What decides precast wall price per running foot', list: ['Wall height', 'Panel thickness and reinforcement', 'Column spacing and foundation type', 'Ground conditions on site', 'Distance from the precast plant', 'Gates, barbed wire or other extras'] },
+      { h: 'What decides precast wall price per running foot', list: ['Wall height', 'Panel thickness and reinforcement', 'Column spacing and foundation type', 'Ground conditions on site', 'Distance from the precast plant', 'Barbed wire or other extras'] },
       { h: 'When brick may still make sense', p: 'Very short lengths, unusual shapes, or where a plastered architectural finish is needed.' },
     ],
     faqs: [
-      { q: 'Do you make the precast panels yourselves?', a: 'Yes, at our own precast plant, and our own team installs them.' },
+      { q: 'Do you make the precast panels yourselves?', a: 'Yes, at our own precast plant at Bhatpur, Sankheda, and our own team installs them. Walls start from ₹65 per sq ft.' },
       { q: 'How much does a precast compound wall cost?', a: 'It depends on height, length and site conditions. Book a free site visit for an exact quote.' },
     ],
     services: ['precast-compound-wall', 'civil-works'],

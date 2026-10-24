@@ -16,6 +16,8 @@ export type ServicePage = {
   insight: { title: string; text: string }; // Phase 2: the new way to see it
   faqs: Faq[];
   industries: string[]; // industry page slugs
+  // Product details shown as a spec table with a price (only figures confirmed by the owner)
+  product?: { specs: { k: string; v: string }[]; priceFrom: number; priceUnit: string; priceNote: string; whatsapp: string };
 };
 
 const free = 'Free site visit and quote, with no obligation';
@@ -214,22 +216,43 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'precast-compound-wall',
-    title: 'Precast Compound Wall in Vadodara, Gujarat | Jay Ambe',
-    description: 'Precast compound walls made at our own precast plant, delivered and installed for factories, warehouses and industrial plots in Gujarat.',
+    title: 'Precast Compound Wall Vadodara | From ₹65/sq ft | Jay Ambe',
+    description: 'Precast RCC compound walls from our own plant, 6 to 20 ft high, from ₹65/sq ft. Delivered and installed across Vadodara for factories, plots and farms.',
     eyebrow: 'Precast compound walls',
     headline: 'Your Compound Wall Shouldn’t Take Months.',
     highlight: 'Precast Walls, Made in Our Own Plant.',
-    hooks: ['Wall panels cast at our own precast plant', 'Delivered and installed on your site by our own team', 'Much faster than brick-and-plaster walls built on site', free],
+    hooks: ['Cast at our own precast plant at Bhatpur, Sankheda', 'Heights from 6 ft to 20 ft, starting from ₹65 per sq ft', 'Installed by our own team, about 20 poles a day', free],
     question: 'Why build a wall brick by brick when it can be made in a factory?',
     problems: ['Site-built walls take weeks of masonry and curing', 'Quality varies from one stretch to the next', 'Labour and material management on site'],
-    scope: ['Precast wall panels and columns from our own plant', 'Delivery to site', 'Installation by our own team', 'Compound walls for factories, warehouses and plots'],
+    scope: ['Precast RCC panels and columns from our own plant', 'Fixed and folding (movable) precast walls', 'Delivery to your site', 'Installation by our own team', 'Compound walls for factories, GIDC plots, warehouses, farms and open land'],
     insight: { title: 'A wall made in a factory is a wall you don’t wait for.', text: 'Precast panels are cast in controlled conditions, so the quality is consistent, and installation on site is quick.' },
     faqs: [
-      { q: 'Where is your precast plant?', a: 'Contact us and we’ll share details and arrange a visit.' },
-      { q: 'Which sites is it suitable for?', a: 'Factories, warehouses, industrial plots and project sites.' },
-      { q: 'Do you install as well as supply?', a: 'Yes, delivery and installation by our own team.' },
+      { q: 'Where is your precast plant?', a: 'Our precast plant is at Bhatpur, Sankheda. We cast the panels and columns there and deliver them to your site.' },
+      { q: 'What is the price of a precast compound wall?', a: 'Starting from ₹65 per sq ft. The final price depends on height, total length, ground conditions and location. Outside Vadodara, transport is charged extra.' },
+      { q: 'What heights can you make?', a: '6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18 and 20 ft.' },
+      { q: 'Do you make folding (movable) compound walls?', a: 'Yes. Folding precast walls can be taken down and re-installed, which suits temporary boundaries and phased plots.' },
+      { q: 'How fast can you install?', a: 'Our crew installs about 20 poles a day, depending on site access and ground conditions.' },
+      { q: 'Do you supply outside Vadodara?', a: 'Our walls are sold for Vadodara. For sites outside Vadodara, transport is charged extra.' },
+      { q: 'Do you make gates?', a: 'No. We supply and install the precast wall; gates are arranged separately by you or your fabricator.' },
+      { q: 'Which sites is it suitable for?', a: 'Factories, GIDC plots, warehouses, farms, open land and project sites.' },
     ],
     industries: ['chemical-plants', 'pharmaceutical-plants'],
+    product: {
+      specs: [
+        { k: 'Wall heights', v: '6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18 and 20 ft' },
+        { k: 'Panel thickness', v: '50 mm' },
+        { k: 'Column size', v: '150 × 150 mm' },
+        { k: 'Concrete grade', v: 'M15 and M25' },
+        { k: 'Types', v: 'Fixed and folding (movable) walls' },
+        { k: 'Installation speed', v: 'About 20 poles a day' },
+        { k: 'Made at', v: 'Our own precast plant, Bhatpur, Sankheda' },
+        { k: 'Supply area', v: 'Vadodara (transport extra outside Vadodara)' },
+      ],
+      priceFrom: 65,
+      priceUnit: 'sq ft',
+      priceNote: 'Final price depends on height, total length, ground conditions and location. Outside Vadodara, transport is extra. We confirm an exact quote after a free site visit.',
+      whatsapp: 'Hello, I need a quote for a precast compound wall. Length: __ ft, height: __ ft, location: __',
+    },
   },
   {
     slug: 'piping',

@@ -63,7 +63,6 @@ export const serviceFaqs: Record<string, Faq[]> = {
     { q: 'Do you supply the steel?', a: 'We can procure steel to your specification or erect steel you supply.' },
   ],
   'precast-compound-wall': [
-    { q: 'What is the precast compound wall price per running foot?', a: 'It depends on wall height, panel thickness, column spacing, ground conditions and distance from our plant. Book a free site visit for an exact quote.' },
     { q: 'Is a precast compound wall better than a brick wall?', a: 'Precast is faster to install and more consistent in quality, with no masonry or curing on site. Read our precast vs brick wall guide.' },
     { q: 'Do you make the precast panels yourselves?', a: 'Yes, at our own precast plant, and our own team installs them.' },
   ],

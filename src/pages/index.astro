@@ -44,7 +44,7 @@ const compare = [
       <div class="story-intro">
         <span class="eyebrow">Before you choose a contractor</span>
         <h2>Why do some new plants start on time, while others run months late?</h2>
-        <p class="lead">It's rarely the budget or the drawings. In {YEARS} years of building plants in Gujarat, we've seen the difference decided <i>before the first foundation is poured.</i></p>
+        <p class="lead">It's rarely the budget or the drawings. In {YEARS} years as an industrial construction company in Vadodara, building plants across Gujarat, we've seen the difference decided <i>before the first foundation is poured.</i></p>
       </div>
       <PourScene />
       </div>
@@ -136,7 +136,7 @@ const compare = [
     <div class="wrap">
       <div class="center">
         <span class="eyebrow">What we deliver</span>
-        <h2>One contractor. Every trade your plant needs.</h2>
+        <h2>One construction company in Vadodara. Every trade your plant needs.</h2>
       </div>
       <div class="grid g4 svc">
         {serviceGroups.map((g) => (
@@ -149,6 +149,11 @@ const compare = [
         ))}
       </div>
       <p class="center industries"><b>Industries we serve:</b> {industries.join(' · ')}</p>
+      <a class="precast-band" href="/services/precast-compound-wall/">
+        <span class="pb-tag">Our own precast plant</span>
+        <span class="pb-text"><b>Compound wall first?</b> Precast walls from 6 to 20 ft, fixed or folding, made at our own plant and installed by our crew. Starting from ₹65 per sq ft.</span>
+        <span class="pb-go">See sizes and price →</span>
+      </a>
     </div>
   </section>
 
@@ -277,4 +282,9 @@ const compare = [
     .wrong { grid-template-columns: 1fr 1fr; }
     .stats { grid-template-columns: repeat(2, 1fr); }
   }
+  .precast-band { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 32px; padding: 20px 24px; background: #fff; border-left: 6px solid var(--accent); border-radius: var(--radius); box-shadow: 0 6px 24px rgba(11,58,102,.10); color: var(--ink); text-decoration: none; }
+  .precast-band:hover { box-shadow: 0 10px 30px rgba(11,58,102,.18); }
+  .pb-tag { background: var(--navy); color: #fff; font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; padding: 6px 10px; border-radius: 4px; }
+  .pb-text { flex: 1 1 320px; }
+  .pb-go { color: var(--orange); font-weight: 700; white-space: nowrap; }
 </style>

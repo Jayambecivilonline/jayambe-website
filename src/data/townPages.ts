@@ -62,6 +62,14 @@ export const towns: Town[] = [
     ],
     clients: ['Pavan Gases, Makarpura GIDC'],
   },
+  {
+    slug: 'waghodia', name: 'Waghodia', loc: 'waghodia', where: 'in Waghodia GIDC and Waghodia taluka',
+    context: [
+      'Waghodia GIDC lies east of Vadodara city and has a mix of chemical, pharmaceutical and engineering units, with new plots and expansions alongside older plants. Many sites here combine new construction with work beside running production.',
+      'We have not yet built inside Waghodia GIDC itself, so we will not claim clients here. Our chemical-plant work across Vadodara, for clients such as Nexcel Chemicals and Gulbrandsen Chemicals, is the same kind of work Waghodia units need.',
+    ],
+    clients: [], nearby: ['Nexcel Chemicals, Vadodara', 'Gulbrandsen Chemicals (Akalbara and Dahej)'],
+  },
 ];
 
 // The four keywords built per town, with the parent service and the shared scope content.
@@ -389,6 +397,51 @@ export const local: Record<string, Local> = {
       { q: 'Can you replace my factory floor in sections?', a: 'Yes, so production continues around the section being rebuilt.' },
       { q: 'Do you also build new floors?', a: 'Yes, for new sheds and warehouses in Makarpura and across Vadodara.' },
       { q: 'How long before we can use the new floor?', a: 'It depends on the slab and loads; curing time is planned into the schedule.' },
+    ],
+  },
+  // ---------- Waghodia ----------
+  'waghodia/warehouse-construction': {
+    title: 'Warehouse Construction in Waghodia GIDC | Jay Ambe',
+    description: 'Warehouses and stores in Waghodia GIDC, Vadodara: raw material and finished goods stores for chemical and pharma units, with floors, roads and fire fighting.',
+    h1: 'Warehouse Construction in Waghodia GIDC',
+    intro: 'In Waghodia, a warehouse is often a store for a chemical or pharmaceutical unit: raw materials, drums, packed goods and sometimes material that needs a proper fire system and drainage. We build the structure, floor, docks, roads and fire fighting together, so the store is ready to use and ready for inspection.',
+    faqs: [
+      { q: 'Do you build warehouses in Waghodia GIDC?', a: 'Yes, new warehouses and stores for units in Waghodia GIDC and Waghodia taluka.' },
+      { q: 'Can you build stores for chemical or pharma material?', a: 'Yes, to your consultant’s design, including the fire system, floor and drainage the material needs.' },
+      { q: 'Have you worked in Waghodia before?', a: 'Not inside Waghodia GIDC itself yet. We work for chemical plants across Vadodara, a short drive away.' },
+    ],
+  },
+  'waghodia/industrial-shed-construction': {
+    title: 'Industrial Shed Construction in Waghodia GIDC | Jay Ambe',
+    description: 'Steel and PEB industrial sheds in Waghodia GIDC near Vadodara, for new units and expansions, from foundations and steel to roofing and floors.',
+    h1: 'Industrial Shed Construction in Waghodia GIDC',
+    intro: 'Waghodia has both new plots and established units adding capacity. A new production shed, an engineering workshop or an extension beside a running plant all start with the same decisions: span, height, crane and roofing. We help you make them, then build the shed from foundation to roof.',
+    faqs: [
+      { q: 'Do you build sheds in Waghodia GIDC?', a: 'Yes, steel and PEB sheds for new units and expansions.' },
+      { q: 'Can you extend a shed beside a running plant?', a: 'Yes, with the work area separated and lifts planned under your permit system.' },
+      { q: 'Do you do the floor and drainage too?', a: 'Yes, the floor slab, plinth and drains around the shed.' },
+    ],
+  },
+  'waghodia/road-construction': {
+    title: 'Road Construction in Waghodia GIDC | Jay Ambe',
+    description: 'RCC internal roads, approach roads, yards and tanker areas for factories in Waghodia GIDC, Vadodara, built with drains and road crossings.',
+    h1: 'Road Construction in Waghodia GIDC',
+    intro: 'Chemical and pharma units in Waghodia move tankers, drums and heavy trucks through their internal roads every day. In chemical areas, roads also have to resist oil and solvent spills. We build RCC internal roads, approach roads and yards designed for that traffic, with drains and pipe crossings laid before the concrete.',
+    faqs: [
+      { q: 'Do you build roads inside Waghodia units?', a: 'Yes, internal roads, yards and approach roads, including inside running plants.' },
+      { q: 'Why RCC for a chemical unit?', a: 'Oils and solvents soften bitumen and heavy tankers rut it. RCC usually lasts longer.' },
+      { q: 'Do you build drains with the road?', a: 'Yes, side drains and culverts are built at the same time.' },
+    ],
+  },
+  'waghodia/industrial-flooring': {
+    title: 'Industrial Flooring in Waghodia GIDC | Jay Ambe',
+    description: 'Industrial RCC floor slabs for factories, stores and process areas in Waghodia GIDC, Vadodara, with slopes, drains and acid-resistant lining where needed.',
+    h1: 'Industrial Flooring in Waghodia GIDC',
+    intro: 'Floors in Waghodia units range from warehouse slabs for forklifts to process-area floors that must slope to drains and resist chemical spills. We build RCC floor slabs with the base, joints and slopes your use needs, and add acid-resistant lining where the design calls for it.',
+    faqs: [
+      { q: 'Do you build floors in Waghodia GIDC?', a: 'Yes, for warehouses, sheds and process areas.' },
+      { q: 'Do you do acid-resistant floors?', a: 'Yes, acid-resistant lining for floors, drains and pits where the design calls for it.' },
+      { q: 'Can you replace a floor while the unit runs?', a: 'Yes, in sections, so production continues around the work.' },
     ],
   },
 };
