@@ -115,3 +115,9 @@ Supporting pages (About, Projects, Safety, Careers) end with the Phase 4 CTA ban
 - Waghodia added to town pages (no client there; "Our work nearby" only).
 - Vipulbhai is **not** to be shown as author of guides (the existing company byline that names him as founder is fine).
 - Strategy doc (claude.ai): Vadodara SEO Strategy, upgraded, 24 Oct 2026. Still needed from owner: 3–5 projects with photos, office map pin and hours, links to existing directory listings.
+
+## Trend-led pages (29 Oct 2026)
+- Google Trends (12 months): Gujarat averages PEB 53, industrial shed 29, compound wall 12, factory construction 6, warehouse construction ~0. Top related in Gujarat: "construction cost calculator", "construction cost per square feet". Rising in India: "warehouse construction cost per square foot" (+90%), "compound wall designs photos" (+120%), "construction company near me". Industrial shed top related: design, construction cost, manufacturers.
+- Built `/compound-wall-cost-calculator/` (length × height × ₹65 from the precast `product` data; WhatsApp message carries the numbers). Linked from footer, precast price card, homepage precast band and the readymade wall page.
+- 5 new guides (28 total): industrial-construction-vadodara-guide, what-is-industrial-construction, warehouse-construction-cost-per-sq-ft-vadodara, industrial-shed-design-guide, gidc-industrial-estates-vadodara.
+- Next trend idea: "compound wall designs photos" needs real wall photos from the owner first.

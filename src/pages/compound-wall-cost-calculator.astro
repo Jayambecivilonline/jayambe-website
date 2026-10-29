@@ -1,0 +1,131 @@
+---
+// Precast compound wall cost calculator. Uses only the owner-confirmed figures (heights, ₹65/sq ft "from" price)
+// from the precast product data, so the estimate stays honest: a starting figure, not a quote.
+import Base from '../layouts/Base.astro';
+import FaqList from '../components/FaqList.astro';
+import SiteVisitForm from '../components/SiteVisitForm.astro';
+import { servicePages } from '../data/servicePages';
+import { company, FOUNDED } from '../data/site';
+
+const product = servicePages.find((p) => p.slug === 'precast-compound-wall')!.product!;
+const heights = product.specs.find((s) => s.k === 'Wall heights')!.v.replace(' and ', ', ').replace(' ft', '').split(',').map((h) => Number(h.trim()));
+const rate = product.priceFrom;
+const url = new URL('/compound-wall-cost-calculator/', Astro.site).href;
+
+const faqs = [
+  { q: 'How is the compound wall cost calculated?', a: `Wall area (length × height, in sq ft) multiplied by the rate. Our precast walls start from ₹${rate} per sq ft, so a 100 ft long, 7 ft high wall is 700 sq ft, about ₹${(700 * rate).toLocaleString('en-IN')} at the starting rate.` },
+  { q: 'Is the calculator price final?', a: 'No. It is a starting estimate. The final price depends on height, total length, ground conditions and location, and transport is extra outside Vadodara. We confirm an exact quote after a free site visit.' },
+  { q: 'What heights can I choose?', a: `${heights.join(', ')} ft.` },
+  { q: 'Do you make folding (movable) walls?', a: 'Yes, fixed and folding precast walls, from our own plant at Bhatpur, Sankheda.' },
+  { q: 'How quickly can the wall be installed?', a: 'Our crew installs about 20 poles a day, depending on site access and ground conditions.' },
+  { q: 'Does the price include gates?', a: 'No. We supply and install the precast wall; gates are arranged separately.' },
+];
+
+const schema = [
+  { '@type': 'WebApplication', name: 'Precast Compound Wall Cost Calculator', url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: rate, priceCurrency: 'INR', description: `Precast compound wall from ₹${rate} per sq ft` },
+    provider: { '@id': new URL('#business', Astro.site).href } },
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: Astro.site?.href },
+    { '@type': 'ListItem', position: 2, name: 'Precast Compound Walls', item: new URL('/services/precast-compound-wall/', Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: 'Cost calculator', item: url },
+  ] },
+];
+---
+<Base title="Compound Wall Cost Calculator Vadodara | From ₹65/sq ft" description={`Estimate your precast compound wall cost in seconds: enter length and height. Walls 6–20 ft from ₹${rate}/sq ft, made at our own plant and installed in Vadodara.`} schema={schema}>
+  <section class="hero blueprint dark">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/services/precast-compound-wall/">Precast Compound Walls</a> › <span>Cost calculator</span></nav>
+      <span class="eyebrow">Precast compound walls · Vadodara · Since {FOUNDED}</span>
+      <h1>Compound Wall Cost Calculator</h1>
+      <p class="lead">Enter your wall length and height to see a starting estimate for a precast compound wall from our own plant. Walls start from ₹{rate} per sq ft.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap calc-grid">
+      <form class="card calc" id="wallcalc" onsubmit="return false">
+        <label>Wall length (running feet)
+          <input type="number" id="len" min="1" step="1" value="100" inputmode="numeric" />
+        </label>
+        <label>Wall height (feet)
+          <select id="ht">{heights.map((h) => <option value={h} selected={h === 7}>{h} ft</option>)}</select>
+        </label>
+        <div class="out" aria-live="polite">
+          <div><span>Wall area</span><b id="area">700 sq ft</b></div>
+          <div class="big"><span>Starting estimate</span><b id="cost">₹45,500</b></div>
+        </div>
+        <p class="small">At the starting rate of ₹{rate}/sq ft. Final price depends on height, length, ground and location; transport extra outside Vadodara. Gates not included.</p>
+        <a id="wa" class="btn btn-primary" href={company.whatsapp} target="_blank" rel="noopener">💬 Send these numbers on WhatsApp</a>
+      </form>
+      <div>
+        <h2>How the estimate works</h2>
+        <p>A precast compound wall is priced by its face area: <b>length × height = sq ft</b>. Multiply by the rate per sq ft and you have the wall cost. Our walls start from <b>₹{rate} per sq ft</b>.</p>
+        <h3>What can change the final price</h3>
+        <ul>
+          <li><b>Height:</b> taller walls need more panels per bay.</li>
+          <li><b>Total length:</b> longer runs make better use of each trip and crew day.</li>
+          <li><b>Ground:</b> sloping, soft or filled ground changes the column pits.</li>
+          <li><b>Location:</b> walls are sold for Vadodara; outside Vadodara, transport is extra.</li>
+        </ul>
+        <h3>Our precast wall in short</h3>
+        <ul>
+          {product.specs.map((s) => <li><b>{s.k}:</b> {s.v}</li>)}
+        </ul>
+        <p><a href="/services/precast-compound-wall/">Full precast compound wall details →</a> · <a href="/guides/precast-compound-wall-vs-brick-wall/">Precast vs brick wall →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <FaqList faqs={faqs} heading="Compound wall cost: FAQs" open={2} />
+
+  <section class="section dark blueprint" id="quote">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">Free site visit</span>
+        <h2>Get an exact quote for your wall</h2>
+        <p class="lead">Our team measures the boundary, checks the ground and sends a firm quote, free.</p>
+      </div>
+      <SiteVisitForm />
+    </div>
+  </section>
+</Base>
+
+<script define:vars={{ rate, phone: '917383503062' }}>
+  const len = document.getElementById('len');
+  const ht = document.getElementById('ht');
+  const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+  function update() {
+    const l = Math.max(0, Number(len.value) || 0);
+    const h = Number(ht.value);
+    const area = l * h;
+    document.getElementById('area').textContent = area.toLocaleString('en-IN') + ' sq ft';
+    document.getElementById('cost').textContent = inr(area * rate);
+    const msg = `Hello, I need a quote for a precast compound wall. Length: ${l} ft, height: ${h} ft (${area} sq ft). Location: `;
+    document.getElementById('wa').href = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
+  }
+  len.addEventListener('input', update);
+  ht.addEventListener('change', update);
+  update();
+</script>
+
+<style>
+  .hero { padding: 48px 0 56px; }
+  .crumbs { font-size: 14px; margin-bottom: 18px; color: var(--navy-soft); }
+  .crumbs a { color: var(--navy-soft); }
+  .calc-grid { display: grid; grid-template-columns: minmax(280px, 420px) 1fr; gap: 48px; align-items: start; }
+  .calc { border-top: 4px solid var(--accent); display: grid; gap: 16px; }
+  .calc label { display: grid; gap: 6px; font-weight: 600; color: var(--navy); }
+  .calc input, .calc select { font: inherit; font-size: 18px; padding: 12px 14px; border: 2px solid #C9D7E8; border-radius: 6px; background: #fff; color: var(--ink); }
+  .calc input:focus, .calc select:focus { outline: none; border-color: var(--accent); }
+  .out { display: grid; gap: 10px; background: var(--tint); border-radius: 8px; padding: 16px; }
+  .out div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .out span { font-weight: 600; }
+  .out b { font-family: var(--head); font-size: 24px; color: var(--navy); }
+  .out .big b { font-size: 40px; color: var(--orange); }
+  .small { font-size: 14px; margin: 0; }
+  .calc .btn { justify-content: center; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  @media (max-width: 900px) { .calc-grid, .two { grid-template-columns: 1fr; } }
+</style>

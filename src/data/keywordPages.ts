@@ -816,7 +816,7 @@ export const keywordPages: KeywordPage[] = [
     service: 'precast-compound-wall',
     guides: ['precast-compound-wall-vs-brick-wall'],
     related: ['gidc-factory-construction', 'warehouse-construction', 'new-plant-construction'],
-    note: 'Readymade compound walls start from ₹65 per sq ft. The final price depends on height, length, ground and location (transport extra outside Vadodara). You get an exact quote after a free site visit.',
+    note: 'Readymade compound walls start from ₹65 per sq ft; try our compound wall cost calculator for a quick estimate. The final price depends on height, length, ground and location (transport extra outside Vadodara). You get an exact quote after a free site visit.',
   },
 
   // ---------------- MEP ----------------
