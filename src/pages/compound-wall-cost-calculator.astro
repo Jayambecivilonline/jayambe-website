@@ -105,6 +105,7 @@ const schema = [
     const msg = `Hello, I need a quote for a precast compound wall. Length: ${l} ft, height: ${h} ft (${area} sq ft). Location: `;
     document.getElementById('wa').href = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
   }
+  document.getElementById('wa').addEventListener('click', () => window.gtag && window.gtag('event', 'calculator_whatsapp', { wall_sqft: Number(len.value) * Number(ht.value) }));
   len.addEventListener('input', update);
   ht.addEventListener('change', update);
   update();

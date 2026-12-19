@@ -16,12 +16,12 @@ const url = new URL(`/${t.slug}/${s.slug}/`, Astro.site).href;
 const parent = serviceGroups.flatMap((g) => g.services).find((x) => x.slug === s.service);
 const relGuides = s.guides.map((g) => guides.find((x) => x.slug === g)).filter(Boolean) as typeof guides;
 const siblings = townServices.filter((x) => x.slug !== s.slug);
-const otherTowns = towns.filter((x) => x.slug !== t.slug);
+
+const master = s.slug === 'industrial-shed-construction' ? 'peb-erection' : s.slug;
+const masterLabel = s.slug === 'industrial-shed-construction' ? 'PEB and shed erection in Vadodara' : `${s.label} in Vadodara`;
 
 const faqs = [
   ...page.faqs,
-  { q: `Is the site visit and quote for ${s.topic} in ${t.name} free?`, a: 'Yes. Our engineer visits your site, studies the requirement and sends a detailed quote, free and with no obligation.' },
-  { q: 'How will I know how the work is going?', a: 'You get a daily progress report every evening: manpower on site, measured work done and equipment deployed.' },
 ];
 
 const steps = [
@@ -63,6 +63,7 @@ const schema = [
       <div>
         <h2>{s.label} in {t.name}</h2>
         <p class="lead">{page.intro}</p>
+        {page.points && (<><h3>What matters for {s.topic} in {t.name}</h3><ul class="pts">{page.points.map((x) => <li><b>{x.h}.</b> {x.p}</li>)}</ul></>)}
         <h3>Building in {t.name}</h3>
         {t.context.map((p) => <p>{p}</p>)}
       </div>
@@ -85,32 +86,14 @@ const schema = [
       <div>
         <span class="eyebrow">Scope</span>
         <h2>What we do in {t.name}</h2>
-        <ul class="ticks">{s.scope.map((x) => <li>{x}</li>)}</ul>
+        <ul class="ticks">{s.scope.slice(0, 5).map((x) => <li>{x}</li>)}</ul>
         {parent && <p>This is part of our <a href={`/services/${parent.slug}/`}>{parent.name}</a> service.</p>}
       </div>
-      <div>
-        <span class="eyebrow">Avoid these</span>
-        <h2>Common mistakes with {s.topic}</h2>
-        <ol class="mist">{s.mistakes.map((m) => <li>{m}</li>)}</ol>
+      <div class="card more">
+        <h3>Planning {s.topic}? Read this first</h3>
+        <p>What decides the cost: {s.decides.map((d) => d.h.toLowerCase()).join(', ')}. The full explanation, common mistakes and how to compare quotes are in our <a href={`/vadodara/${master}/`}>{masterLabel}</a> page{relGuides.length > 0 && <> and the guide <a href={`/guides/${relGuides[0].slug}/`}>{relGuides[0].h1}</a></>}.</p>
+        <p class="trust">{YEARS} years in Gujarat · 25+ industrial clients · 0 safety incidents · <a href="/clients/">See our clients →</a></p>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <span class="eyebrow">Quality and cost</span>
-      <h2>What decides the quality and cost of {s.topic}</h2>
-      <div class="grid g2">{s.decides.map((d) => <div class="card dcard"><h3>{d.h}</h3><p>{d.p}</p></div>)}</div>
-      <p class="note">We don’t publish rates, because a price without these details is not comparable. You get an exact, itemised quote after a free site visit.</p>
-    </div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap">
-      <span class="eyebrow">How it works</span>
-      <h2>How a {s.topic} project in {t.name} runs</h2>
-      <ol class="steps">{steps.map((x) => <li><b>{x.t}</b><p>{x.d}</p></li>)}</ol>
-      <p class="trust">{YEARS} years in Gujarat · 25+ industrial clients · 0 safety incidents · <a href="/clients/">See our clients →</a></p>
     </div>
   </section>
 
@@ -125,7 +108,6 @@ const schema = [
         {relGuides.length > 0 && (<><h3>Helpful guides</h3>{relGuides.map((g) => <a href={`/guides/${g.slug}/`}>{g.h1} →</a>)}</>)}
         <h3>{s.label} nearby</h3>
         <a href={`/vadodara/${s.slug === 'industrial-shed-construction' ? 'peb-erection' : s.slug}/`}>{s.slug === 'industrial-shed-construction' ? 'PEB erection in Vadodara' : `${s.label} in Vadodara`} →</a>
-        {otherTowns.map((x) => <a href={`/${x.slug}/${s.slug}/`}>{s.label} in {x.name} →</a>)}
       </div>
     </div>
   </section>
@@ -161,6 +143,7 @@ const schema = [
   .facts ul { padding-left: 18px; }
   .facts h3 + ul { margin-bottom: 18px; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .pts { padding-left: 20px; } .pts li { padding: 4px 0; }
   .ticks { list-style: none; padding: 0; }
   .ticks li { padding: 6px 0 6px 28px; position: relative; }
   .ticks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }

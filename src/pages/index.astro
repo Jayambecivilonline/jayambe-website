@@ -62,7 +62,7 @@ const compare = [
       <div class="stats">
         {stats.map((s) => (
           <div class:list={['stat', { todo: !s.confirmed }]}>
-            <b>{s.value}</b><span>{s.label}</span>
+            <b>{s.value}</b> <span>{s.label}</span>
             {!s.confirmed && <em class="todo-note">real number needed</em>}
           </div>
         ))}

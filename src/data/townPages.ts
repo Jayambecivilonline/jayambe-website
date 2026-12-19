@@ -127,7 +127,7 @@ export const townServices: TownService[] = [
 ];
 
 // Unique content per page: title (≤60), description (≤160), H1, local intro and local FAQs.
-type Local = { title: string; description: string; h1: string; intro: string; faqs: Faq[] };
+type Local = { title: string; description: string; h1: string; intro: string; faqs: Faq[]; points?: { h: string; p: string }[] };
 export const local: Record<string, Local> = {
   // ---------- Karjan ----------
   'karjan/warehouse-construction': {
@@ -445,3 +445,149 @@ export const local: Record<string, Local> = {
     ],
   },
 };
+
+// Three local considerations per page, so each town page says something its siblings don't
+// (written from the town facts above; no invented clients, distances or rules).
+const POINTS: Record<string, { h: string; p: string }[]> = {
+  'karjan/warehouse-construction': [
+    { h: 'Highway trucks from day one', p: 'A warehouse near NH48 receives full-size trailers. Size the yard and turning circle for them before fixing the building footprint.' },
+    { h: 'Two markets, one store', p: 'Stock moving both to Vadodara and to the Bharuch belt means docks on more than one side can pay off. Decide this at layout stage.' },
+    { h: 'Secure the plot early', p: 'Open land along the highway is easy to enter. A precast compound wall from our plant can go up before the building starts.' },
+  ],
+  'karjan/industrial-shed-construction': [
+    { h: 'Workshops grow', p: 'Fabrication and processing units in Karjan often add bays later. Design one gable end to be extended.' },
+    { h: 'Crane decision first', p: 'If a crane may come in a few years, size columns and foundations for it now; retrofitting costs far more.' },
+    { h: 'Heat and light', p: 'Ridge ventilators and skylights keep a working shed usable through Gujarat summers without heavy power use.' },
+  ],
+  'karjan/road-construction': [
+    { h: 'The approach road matters most', p: 'The stretch from the highway to your gate takes every truck. It deserves the thickest slab and the best base.' },
+    { h: 'Turning areas crack first', p: 'Where trucks turn and stand, slabs carry the highest stress. Joints and thickness there need extra care.' },
+    { h: 'Water from the highway side', p: 'Plots beside a raised highway can receive run-off. Check levels and plan side drains before the road is cast.' },
+  ],
+  'karjan/industrial-flooring': [
+    { h: 'Storage floors take point loads', p: 'Racking legs concentrate load on small areas. The floor must be designed for leg loads, not just average weight.' },
+    { h: 'Old sheds, new use', p: 'When an older Karjan shed becomes a store, its floor is often too thin. Test it before loading racking.' },
+    { h: 'Dock edges wear fast', p: 'Forklifts cross the dock edge all day. Edge protection and proper joints there prevent early damage.' },
+  ],
+  'por/warehouse-construction': [
+    { h: 'Close to the city, close to NH48', p: 'Por suits distribution into Vadodara. Fast truck turnaround matters more than maximum floor area.' },
+    { h: 'Plan the dock count', p: 'Count trucks per day and peak hours, then plan docks and yard to match, so trucks never queue on the estate road.' },
+    { h: 'Leave room to grow', p: 'Place the first building so a second one can follow on the same plot without blocking truck movement.' },
+  ],
+  'por/industrial-shed-construction': [
+    { h: 'Mixed estate, mixed sheds', p: 'Por–Ramangamdi has workshops, production halls and stores. Start from what will happen inside, then fix span and height.' },
+    { h: 'Compare steel, not rates', p: 'Ask every bidder for the steel weight behind their rate per sq ft; it is the biggest hidden difference.' },
+    { h: 'Floor and drains with the shed', p: 'Build the floor slab, plinth and drains in the same job so levels match and nothing is broken later.' },
+  ],
+  'por/road-construction': [
+    { h: 'Expressway-size trucks', p: 'Units near the expressway receive large vehicles. Design internal roads for the heaviest truck that will enter.' },
+    { h: 'Gate and yard first', p: 'The gate area and yard carry the most traffic. Build them strongest, then the lighter internal roads.' },
+    { h: 'Crossings before concrete', p: 'Lay sleeves for future pipes and cables before casting, so the new road is never broken for a cable.' },
+  ],
+  'por/industrial-flooring': [
+    { h: 'Workshop and store floors differ', p: 'A machine workshop needs isolated machine bases; a store needs racking loads. Do not specify one floor for both.' },
+    { h: 'Compaction under the slab', p: 'Most floor cracks start below the concrete. Filled plots need compaction in layers before the slab.' },
+    { h: 'Phase work in running units', p: 'Floors can be replaced bay by bay so a running unit keeps working around the section being cast.' },
+  ],
+  'dahej/warehouse-construction': [
+    { h: 'Stores inside chemical plants', p: 'Raw material and drum stores in Dahej often hold hazardous goods. The fire system, kerbs and drainage follow the material.' },
+    { h: 'Coastal corrosion', p: 'Near the coast, roof sheets, fasteners and steel need coatings chosen for salt air as well as chemical fumes.' },
+    { h: 'Mobilising from Vadodara', p: 'We plan crew, material and equipment movement from Vadodara before work starts, and report daily from site.' },
+  ],
+  'dahej/industrial-shed-construction': [
+    { h: 'Paint system is not an extra', p: 'In Dahej, surface preparation and the paint system decide how long the steel lasts. Specify them in the quote.' },
+    { h: 'Wind on open coastal sites', p: 'Large open sites near the coast see strong winds. Roofing fixings and bracing must follow the design for wind load.' },
+    { h: 'Permits shape the schedule', p: 'Inside running plants, hot-work and height permits set the daily work pattern. We plan the sequence around them.' },
+  ],
+  'dahej/road-construction': [
+    { h: 'Tanker traffic', p: 'Plant roads in Dahej carry loaded tankers. Slab thickness and base are designed for them, not for cars.' },
+    { h: 'Spill areas', p: 'Loading bays and tanker areas need concrete that resists oil and chemicals, with kerbs and drains to contain spills.' },
+    { h: 'Monsoon drainage on flat ground', p: 'Flat coastal plots drain slowly. Levels, camber and side drains must move water off the road quickly.' },
+  ],
+  'dahej/industrial-flooring': [
+    { h: 'Slopes to drains', p: 'Process-area floors slope to drains and pits so spills never stand. Slopes are planned with the slab, not added later.' },
+    { h: 'Lining where chemicals reach', p: 'Where acids or solvents reach the floor, a lining or coating to the consultant’s specification protects the concrete.' },
+    { h: 'Bunds around stores', p: 'Stores for liquids often need kerbs or bunds to contain leaks. They are cast with the floor.' },
+  ],
+  'manjusar/warehouse-construction': [
+    { h: 'Empty plot, best moment', p: 'On a new Manjusar plot, layout decisions are free. Fix truck flow, docks and expansion space before anything is built.' },
+    { h: 'Wall first, then building', p: 'A precast compound wall secures the plot and material on site from the first week.' },
+    { h: 'Fire system early', p: 'Underground fire mains are cheapest before roads and floors. Plan them with the building, not after it.' },
+  ],
+  'manjusar/industrial-shed-construction': [
+    { h: 'Build the whole site together', p: 'Shed, floor, roads, drains and fire system planned together cost less than adding each one later.' },
+    { h: 'Size for the second phase', p: 'Many new units expand within a few years. Leave space and a designed extension end for the next bays.' },
+    { h: 'Close to our base', p: 'Manjusar is near our Nandesari office, which keeps supervision and follow-up visits easy.' },
+  ],
+  'manjusar/road-construction': [
+    { h: 'Levels before roads', p: 'New plots are often filled. Set final levels and drain routes first, then build the roads to them.' },
+    { h: 'Finish after heavy work', p: 'Construction traffic damages new roads. The final wearing slab is usually cast after heavy construction is over.' },
+    { h: 'Future service crossings', p: 'Lay sleeves for pipes and cables you will add later, so roads are never cut open.' },
+  ],
+  'manjusar/industrial-flooring': [
+    { h: 'Filled ground needs care', p: 'Plots raised with fill must be compacted in layers, or the floor will settle and crack.' },
+    { h: 'Racking now or later', p: 'If racking may come later, design the floor for it now. Strengthening a floor afterwards is costly.' },
+    { h: 'Machine bases isolated', p: 'Machine foundations are separated from the floor slab so vibration does not crack it.' },
+  ],
+  'savli/warehouse-construction': [
+    { h: 'Space to do it right', p: 'Savli plots usually have room for a full truck yard. Use it: queues on the estate road cost time every day.' },
+    { h: 'Clear height for racking', p: 'Decide racking height first; clear height follows. Adding height later is almost impossible.' },
+    { h: 'One contract for all trades', p: 'Structure, floor, docks, roads, fire system and wall from one team avoids gaps between contractors.' },
+  ],
+  'savli/industrial-shed-construction': [
+    { h: 'Large production sheds', p: 'Bigger spans and taller eaves change the steel weight sharply. Make those choices with the process layout in hand.' },
+    { h: 'Cranes and mezzanines', p: 'A crane or mezzanine affects columns and foundations. Plan it before design, even if it comes later.' },
+    { h: 'PEB or conventional', p: 'Large regular sheds often suit PEB; irregular ones suit conventional steel. We help you decide on site.' },
+  ],
+  'savli/road-construction': [
+    { h: 'Long approach roads', p: 'Spread-out plots can need long approach roads. Their base and drainage decide whether they survive the monsoon.' },
+    { h: 'All-weather access', p: 'A road that floods stops deliveries. Camber and side drains keep trucks moving in heavy rain.' },
+    { h: 'Yard and road together', p: 'Truck yards and roads cast in one programme keep levels matched and joints continuous.' },
+  ],
+  'savli/industrial-flooring': [
+    { h: 'Heavy machines', p: 'Production halls with heavy machines need isolated foundations and a slab designed for the remaining loads.' },
+    { h: 'Forklift traffic lanes', p: 'Main forklift routes take the most wear. Joint layout should avoid placing joints across them where possible.' },
+    { h: 'Curing in the schedule', p: 'Floors need curing time before loading. Build it into the programme instead of rushing machines in.' },
+  ],
+  'makarpura/warehouse-construction': [
+    { h: 'Tight plots', p: 'Makarpura plots are mostly built up. Crane positions, material storage and truck access are planned before work starts.' },
+    { h: 'Converting old sheds', p: 'Turning an old shed into a store usually means a new floor and roof, and checking the old frame.' },
+    { h: 'Work around the business', p: 'We separate and phase work areas so the unit keeps trading while the store is built.' },
+  ],
+  'makarpura/industrial-shed-construction': [
+    { h: 'Matching old steel', p: 'A new bay beside an old shed must line up with its columns, levels and roof. We survey the existing frame first.' },
+    { h: 'Rebuild in phases', p: 'Ageing sheds can often be replaced bay by bay, keeping production running in the rest.' },
+    { h: 'Roof sheets near the end of life', p: 'Corroded sheets and fasteners are common in older estates. Replacement is planned before the monsoon.' },
+  ],
+  'makarpura/road-construction': [
+    { h: 'Patched roads', p: 'Years of patching hide a weak base. Rebuilding properly means new base, new slab and joints, not another patch.' },
+    { h: 'Keep the gate open', p: 'Road work is phased so trucks still enter and leave every day.' },
+    { h: 'Waterlogging', p: 'Low spots in older units collect water. Correcting levels and adding drains fixes the cause.' },
+  ],
+  'makarpura/industrial-flooring': [
+    { h: 'Section by section', p: 'Old floors are replaced in sections so production continues around each one.' },
+    { h: 'Find why it failed', p: 'Before replacing, we check the cause: weak base, missing joints or overload, so the new floor does not fail the same way.' },
+    { h: 'Machines and pits', p: 'Machine bases and pits in older units are isolated from the new slab during replacement.' },
+  ],
+  'waghodia/warehouse-construction': [
+    { h: 'Material decides the store', p: 'Chemical or pharma stores need the fire system, floor and drainage their material calls for. Start from the material list.' },
+    { h: 'Ready for inspection', p: 'Plan kerbs, drainage, fire points and access so the store is ready when inspectors visit.' },
+    { h: 'New plots and old units', p: 'Waghodia has both. A store on a new plot is planned with the layout; one in a running unit is phased around it.' },
+  ],
+  'waghodia/industrial-shed-construction': [
+    { h: 'Beside running plants', p: 'Extensions next to live units need lift plans and permits. We plan the sequence with your operations team.' },
+    { h: 'Corrosive atmospheres', p: 'Near chemical processes, steel and roof sheets need coatings suited to the fumes.' },
+    { h: 'Engineering workshops', p: 'Workshops often need cranes and wide doors. Decide both before the frame is designed.' },
+  ],
+  'waghodia/road-construction': [
+    { h: 'Drums, tankers, forklifts', p: 'Roads in chemical and pharma units take mixed traffic. Design for the heaviest vehicle and the spill risk.' },
+    { h: 'Resist spills', p: 'RCC roads resist oils and solvents better than bitumen in chemical areas.' },
+    { h: 'Drains alongside', p: 'Side drains and culverts are built with the road so water and spills have a planned route.' },
+  ],
+  'waghodia/industrial-flooring': [
+    { h: 'Process floors', p: 'Process areas need slopes to drains and, where chemicals reach, acid-resistant lining.' },
+    { h: 'Clean areas', p: 'Pharma areas may need finishes your consultant specifies. We build the slab to suit them.' },
+    { h: 'Store floors', p: 'Warehouse and store floors are designed for forklifts and racking with proper joints.' },
+  ],
+};
+for (const [k, v] of Object.entries(POINTS)) if (local[k]) local[k].points = v;

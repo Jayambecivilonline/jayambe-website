@@ -163,7 +163,7 @@ export const locationPages: LocationPage[] = [
     intro: 'Manjusar is a growing industrial estate near Vadodara, with new factories, sheds and warehouses coming up. We build them from foundation to roof, and secure the plot with precast compound walls from our own plant.',
     areas: ['Manjusar GIDC', 'Savli taluka'],
     clients: [],
-    nearby: ['Nandesari GIDC clients such as Akshar Chemi and Oriental Aromatics', 'Nexcel Chemicals, Vadodara'],
+    nearby: ['Abbey Chemicals, Swastik Chemicals and Flint Group at Lamdapura, next to Manjusar', 'Nandesari GIDC clients such as Akshar Chemi and Oriental Aromatics'],
     focus: ['factory-construction', 'peb-structures', 'warehouse-construction', 'precast-compound-wall'],
   },
   {
@@ -175,7 +175,7 @@ export const locationPages: LocationPage[] = [
     intro: 'Savli’s industrial area keeps attracting new units. If you’re setting up here, we can take the whole job: civil, steel structure or PEB, utilities, fire fighting and compound wall.',
     areas: ['Savli GIDC', 'Savli taluka'],
     clients: [],
-    nearby: ['Nandesari GIDC clients such as Akshar Chemi and Oriental Aromatics'],
+    nearby: ['Abbey Chemicals, Swastik Chemicals and Flint Group at Lamdapura, Savli taluka', 'Nandesari GIDC clients such as Akshar Chemi and Oriental Aromatics'],
     focus: ['factory-construction', 'industrial-shed-construction', 'peb-structures', 'precast-compound-wall'],
   },
   {
@@ -201,6 +201,29 @@ export const locationPages: LocationPage[] = [
     clients: [],
     nearby: ['Chemical clients across Vadodara, such as Nexcel Chemicals and Gulbrandsen Chemicals'],
     focus: ['industrial-construction', 'piping', 'fire-fighting', 'plant-maintenance'],
+  },
+  {
+    slug: 'bharuch',
+    name: 'Bharuch',
+    title: 'Industrial Construction Contractor in Bharuch | Jay Ambe',
+    description: 'Industrial civil, steel, piping and plant construction in Bharuch district, from a Vadodara contractor working in Dahej today for Gulbrandsen Chemicals.',
+    headline: 'Industrial Construction Across Bharuch District',
+    intro: 'Bharuch district holds some of Gujarat’s biggest chemical belts, from Dahej on the coast to Ankleshwar and Jhagadia. We are working in the district now, at Gulbrandsen Chemicals’ Dahej site, and mobilise our own crew from Vadodara along NH48.',
+    areas: ['Bharuch', 'Dahej', 'Jhagadia', 'Ankleshwar'],
+    clients: ['Gulbrandsen Chemicals (Dahej)'],
+    focus: ['industrial-construction', 'civil-works', 'piping', 'structural-steel'],
+  },
+  {
+    slug: 'ankleshwar',
+    name: 'Ankleshwar',
+    title: 'Industrial Contractor in Ankleshwar GIDC | Jay Ambe',
+    description: 'Civil works, foundations, pipe racks, piping and shutdown support for chemical plants in Ankleshwar GIDC, from a Vadodara contractor since 1996.',
+    headline: 'Civil and Plant Works for Ankleshwar’s Chemical Units',
+    intro: 'Ankleshwar GIDC is one of Gujarat’s densest chemical estates. Its plants need the work we have done in Nandesari for 30 years: foundations, pipe racks, piping, dyke walls and expansions inside running units.',
+    areas: ['Ankleshwar GIDC', 'Panoli', 'Bharuch district'],
+    clients: [],
+    nearby: ['Gulbrandsen Chemicals, Dahej (running now)', 'Chemical plants across Nandesari and Padra, such as Sicgil India and Huntsman'],
+    focus: ['civil-works', 'piping', 'shutdown', 'plant-maintenance'],
   },
   {
     slug: 'karjan',
@@ -263,6 +286,102 @@ const DEEP: Record<string, { sections: { h: string; p: string }[]; faqs: Faq[] }
     faqs: [
       { q: 'Do you have a team in Dahej?', a: 'We mobilise our own crew and equipment from Vadodara for each project in Dahej and keep them on site for the duration of the job.' },
       { q: 'Which client are you working for in Dahej?', a: 'We are currently working at Gulbrandsen Chemicals’ Dahej site.' },
+    ],
+  },
+  padra: {
+    sections: [
+      { h: 'Our strongest client cluster outside Nandesari', p: 'The Padra belt has been a working area for decades: Huntsman and Benzo Chemicals at Umraya, Amoli Organics and M J Paramachem at Luna, Akshay Chemix at Kanjat, and Gulbrandsen Chemicals and BMS Chemicals at Akalbara.' },
+      { h: 'Chemical plants, running every day', p: 'Most work here is inside running chemical plants: piping, foundations, pipe racks, roads and repairs, done under the plant’s permit system.' },
+      { h: 'From Vadodara along the Padra road', p: 'Sites across Umraya, Luna and Kanjat are within easy reach of Vadodara, so supervision and follow-up visits are quick.' },
+      { h: 'What we build here', p: 'Plant civil works, equipment foundations, pipe racks, process and utility piping, sheds, roads and drains, and precast compound walls.' },
+    ],
+    faqs: [
+      { q: 'Which clients have you worked for around Padra?', a: 'Huntsman and Benzo Chemicals (Umraya), Amoli Organics and M J Paramachem (Luna), Akshay Chemix (Kanjat), and Gulbrandsen Chemicals and BMS Chemicals (Akalbara).' },
+      { q: 'Do you work inside running chemical plants in Padra?', a: 'Yes, under the plant’s permit-to-work system, with our own crew.' },
+    ],
+  },
+  makarpura: {
+    sections: [
+      { h: 'One of Vadodara’s oldest estates', p: 'Makarpura GIDC sits inside the city to the south. Plots are mostly built up, so new work usually means upgrading what is already there.' },
+      { h: 'Tight plots, narrow access', p: 'Cranes, material and trucks need a plan before work starts. We sequence the job so the unit keeps working around it.' },
+      { h: 'Typical jobs', p: 'New or extended sheds on old plots, roof sheet replacement, new floors, mezzanines, machine foundations and rebuilt internal roads.' },
+      { h: 'Work here', p: 'We have worked in Makarpura GIDC, including for Pavan Gases.' },
+    ],
+    faqs: [
+      { q: 'Can you extend a shed on a built-up Makarpura plot?', a: 'Yes. We survey the existing frame and plan cranes and access before work starts.' },
+      { q: 'Can you replace a factory floor while we work?', a: 'Yes, section by section, so production continues around each part.' },
+    ],
+  },
+  manjusar: {
+    sections: [
+      { h: 'A growing estate of new plots', p: 'Manjusar GIDC, in Savli taluka, keeps adding new factories, sheds and warehouses. Most jobs start from an empty plot.' },
+      { h: 'Plot first, then building', p: 'Layout, levels, drains, the fire tank and room for expansion are fixed before the shed goes up. A precast compound wall secures the plot first.' },
+      { h: 'Real work next door', p: 'At Lamdapura, beside Manjusar, we have worked for Abbey Chemicals, Swastik Chemicals and Flint Group.' },
+      { h: 'Close to our base', p: 'Manjusar is a short drive from our Nandesari office, which keeps site visits and supervision easy.' },
+    ],
+    faqs: [
+      { q: 'Have you worked near Manjusar?', a: 'Yes, at Lamdapura next to Manjusar, for Abbey Chemicals, Swastik Chemicals and Flint Group.' },
+      { q: 'Can you build a complete new unit on a Manjusar plot?', a: 'Yes: compound wall, shed or PEB building, floor, roads, drains and fire fighting.' },
+    ],
+  },
+  savli: {
+    sections: [
+      { h: 'Where new units set up', p: 'Savli GIDC and Savli taluka attract new manufacturing units. Projects here are usually greenfield, on open plots.' },
+      { h: 'Large sheds and PEB buildings', p: 'Production halls here tend to be large, with wide spans and sometimes cranes. Those choices change the steel and foundations, so they are made first.' },
+      { h: 'Work in Savli taluka', p: 'At Lamdapura in Savli taluka we have worked for Abbey Chemicals, Swastik Chemicals and Flint Group.' },
+      { h: 'Wall, shed, floor, fire: one team', p: 'Compound wall, shed, floor, roads, drains and fire system from one contractor avoids gaps between trades on a new site.' },
+    ],
+    faqs: [
+      { q: 'Have you worked in Savli taluka?', a: 'Yes, at Lamdapura, for Abbey Chemicals, Swastik Chemicals and Flint Group.' },
+      { q: 'Do you build large PEB sheds in Savli?', a: 'Yes, including foundations, erection, roofing and the floor.' },
+    ],
+  },
+  halol: {
+    sections: [
+      { h: 'A manufacturing hub east of Vadodara', p: 'Halol GIDC, in Panchmahal district, has many engineering and supplier units, and new units keep arriving.' },
+      { h: 'What units here need', p: 'Factory buildings, large sheds, warehouses, floors for machines and forklifts, roads, drains and fire systems.' },
+      { h: 'Our work nearby', p: 'We have not built inside Halol GIDC yet, so we do not claim clients here. Our work across Vadodara, such as for Nexcel Chemicals and Pavan Gases, is close by.' },
+      { h: 'Daily reporting from site', p: 'Wherever the site is, you get a daily progress report with manpower, measured work and equipment.' },
+    ],
+    faqs: [
+      { q: 'Have you worked in Halol GIDC?', a: 'Not inside Halol GIDC yet. Our nearest work is across Vadodara.' },
+      { q: 'Do you build factory sheds in Halol?', a: 'Yes, steel and PEB sheds with foundations, floors and roofing.' },
+    ],
+  },
+  waghodia: {
+    sections: [
+      { h: 'Chemical, pharma and engineering units', p: 'Waghodia GIDC, east of Vadodara city, mixes chemical and pharmaceutical plants with engineering units, and both new plots and expansions.' },
+      { h: 'Work beside live processes', p: 'Expansions next to running plants need permits, isolation and careful lifting. That is how we have worked in chemical plants since 1996.' },
+      { h: 'Our work nearby', p: 'We have not built inside Waghodia GIDC itself yet. Our chemical-plant work for clients such as Nexcel Chemicals and Gulbrandsen Chemicals is the same kind of work.' },
+      { h: 'What we build here', p: 'Plant buildings, foundations, pipe racks, piping, stores and warehouses, roads, floors and fire fighting.' },
+    ],
+    faqs: [
+      { q: 'Have you worked inside Waghodia GIDC?', a: 'Not yet inside the estate itself; our chemical-plant work across Vadodara is close by.' },
+      { q: 'Is it Waghodia or Vaghodia?', a: 'Both spellings are used for the same GIDC estate east of Vadodara.' },
+    ],
+  },
+  bharuch: {
+    sections: [
+      { h: 'Gujarat’s chemical corridor', p: 'Bharuch district runs from Dahej on the coast to Ankleshwar and Jhagadia, with some of the state’s largest chemical and petrochemical plants.' },
+      { h: 'Working in the district today', p: 'We are working at Gulbrandsen Chemicals’ Dahej site now, after many years with them at Akalbara near Vadodara.' },
+      { h: 'Mobilising from Vadodara', p: 'Our own crew, supervisors and equipment move from Vadodara along NH48, with material deliveries planned before work starts.' },
+      { h: 'Built for the coast and for chemicals', p: 'Coastal air and chemical fumes are hard on steel and concrete, so coatings, concrete details and drainage get attention from the start.' },
+    ],
+    faqs: [
+      { q: 'Do you work in Bharuch district?', a: 'Yes. We are working in Dahej now, at Gulbrandsen Chemicals’ site.' },
+      { q: 'Do you travel from Vadodara?', a: 'Yes. We mobilise our own crew and equipment from Vadodara and keep them on site for the job.' },
+    ],
+  },
+  ankleshwar: {
+    sections: [
+      { h: 'One of Gujarat’s densest chemical estates', p: 'Ankleshwar GIDC is packed with chemical, dye and pharmaceutical plants, many of them running for decades and still expanding.' },
+      { h: 'Work we know', p: 'Foundations, pipe racks, process and utility piping, dyke walls, tank foundations and shutdown support inside running plants: the same work we have done in Nandesari for 30 years.' },
+      { h: 'Honest about our footprint', p: 'We have not yet worked inside Ankleshwar GIDC. Our nearest running site is Gulbrandsen Chemicals in Dahej.' },
+      { h: 'Daily reporting from site', p: 'You get a daily progress report with manpower, measured work and equipment, wherever the site is.' },
+    ],
+    faqs: [
+      { q: 'Have you worked in Ankleshwar?', a: 'Not inside Ankleshwar GIDC yet. We work for chemical plants in Nandesari, Padra and Dahej.' },
+      { q: 'Do you do shutdown work for Ankleshwar plants?', a: 'Yes. We plan crew, material and permits so shutdown jobs finish inside the window.' },
     ],
   },
   karjan: {

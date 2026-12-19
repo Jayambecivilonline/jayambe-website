@@ -176,11 +176,11 @@ export const keywordPages: KeywordPage[] = [
   },
   {
     slug: 'equipment-foundation',
-    keyword: 'machine foundation contractor in Vadodara',
+    keyword: 'RCC machinery foundation contractor in Vadodara',
     topic: 'equipment foundations',
-    title: 'Machine & Equipment Foundation Contractor, Vadodara',
-    description: 'RCC machine and equipment foundations, pedestals and anchor bolts in Vadodara, built exactly to drawing so your equipment fits first time.',
-    h1: 'Machine and Equipment Foundations in Vadodara, Built to Fit First Time',
+    title: 'RCC & Machinery Foundation Contractor in Vadodara | Jay Ambe',
+    description: 'RCC machinery and equipment foundations in Vadodara: pedestals, tank ring beams, dyke walls and anchor bolts, built to drawing so equipment fits first time.',
+    h1: 'RCC and Machinery Foundation Contractor in Vadodara',
     eyebrow: 'Foundations · Civil works',
     hooks: [
       'RCC foundations and pedestals for pumps, compressors, tanks, vessels and machines',
@@ -194,6 +194,7 @@ export const keywordPages: KeywordPage[] = [
     scope: [
       'RCC foundations and pedestals for rotating and static equipment',
       'Tank foundations and ring beams',
+      'Dyke (bund) walls around tank farms',
       'Anchor bolts, sleeves and pockets set with templates',
       'Foundations for pipe racks, structures and platforms',
       'Grouting after equipment alignment',

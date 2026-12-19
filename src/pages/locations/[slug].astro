@@ -21,9 +21,6 @@ const top = all.slice(0, 4).map((s) => s.name.toLowerCase()).join(", ");
 const faqs = [
   { q: `Do you provide industrial construction in ${page.name}?`, a: `Yes. We build and maintain industrial projects in ${page.areas.join(", ")}, including ${top}.` },
   { q: `Who is a reliable industrial contractor near me in ${page.name}?`, a: `Jay Ambe Engineering Works has worked in Gujarat since ${FOUNDED}, with 25+ industrial clients, our own crew, a daily progress report on every job and zero safety incidents.` },
-  { q: `How quickly can you visit a site in ${page.name}?`, a: "We are based in Nandesari, Vadodara. Contact us and we will arrange a free site visit at a time that suits you." },
-  { q: `Do you build industrial sheds and PEB structures in ${page.name}?`, a: "Yes, along with factory buildings, warehouses and precast compound walls from our own plant." },
-  { q: `Do you install fire fighting systems in ${page.name}?`, a: "Yes: fire hydrant, sprinkler and fire water systems, pressure-tested and documented." },
   { q: "Is the site visit and quote free?", a: "Yes. The first site visit and quote are free, with no obligation." },
   ...(page.faqs ?? []),
 ];

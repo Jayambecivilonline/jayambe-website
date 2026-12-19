@@ -103,12 +103,18 @@ function init() {
   }
 }
 
+// Crawlers and headless renderers (Googlebot, Lighthouse, audit tools) must always see the final numbers.
+// A snapshot taken mid-animation once showed "6 Years" and "40 Workers", so they never animate.
+const isBot = navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|fetch/i.test(navigator.userAgent);
+
 // numbers count up each time they come into view (only plain numbers like 30, 0, 200)
 function countUp(el: HTMLElement) {
+  if (isBot) return;
   el.querySelectorAll<HTMLElement>('.stat b, .big-stats b, .hl-card b, b.num').forEach((b) => {
     const target = b.dataset.target ?? b.textContent?.trim() ?? '';
     if (!/^\d+$/.test(target)) return;
     b.dataset.target = target;
+    b.setAttribute('aria-label', target);   // screen readers hear the real number, never a frame of the count
     const to = Number(target), start = performance.now(), dur = 1200;
     const step = (now: number) => {
       const t = Math.min(1, (now - start) / dur), e = 1 - Math.pow(1 - t, 3);
