@@ -99,6 +99,16 @@ const schema = [
     </section>
   )}
 
+  <section class="section newunit">
+    <div class="wrap">
+      <a class="nu-band" href="/setting-up-a-factory-in-vadodara/">
+        <b>Setting up a new factory in {page.name}?</b>
+        <span>Plot checks, approvals, layout and budget, step by step, plus a free plot check before you buy.</span>
+        <em>Start here →</em>
+      </a>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <span class="eyebrow">How it works</span>
@@ -148,5 +158,9 @@ const schema = [
   @media (max-width: 1000px) { .steps { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 600px) { .steps { grid-template-columns: 1fr; } }
   .dcard h3 { font-size: 22px; }
+  .newunit { padding: 8px 0 0; }
+  .nu-band { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 18px 22px; border-left: 6px solid var(--accent); background: var(--tint); border-radius: var(--radius); color: var(--ink); text-decoration: none; }
+  .nu-band span { flex: 1 1 320px; }
+  .nu-band em { font-style: normal; color: var(--orange); font-weight: 700; }
   @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
 </style>

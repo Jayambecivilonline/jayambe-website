@@ -1,0 +1,165 @@
+---
+// Landing page for companies setting up a NEW factory around Vadodara (owner request, 20 Dec 2026).
+// Answers what a first-time factory builder searches, then offers a free plot check / site visit.
+// Areas list only facts already on the site; approvals are described in general terms.
+import Base from '../layouts/Base.astro';
+import FaqList from '../components/FaqList.astro';
+import SiteVisitForm from '../components/SiteVisitForm.astro';
+import { company, FOUNDED, YEARS, clients } from '../data/site';
+
+const url = new URL('/setting-up-a-factory-in-vadodara/', Astro.site).href;
+const wa = 'https://wa.me/917383503062?text=' + encodeURIComponent('Hello, we are setting up a new factory. Area: __ Plot size: __ Plot bought already? Yes / No. Type of industry: __');
+
+const steps = [
+  { t: 'Choose the area and the plot', d: 'Pick an estate that suits your industry, then check the plot before you pay: access, levels, soil, drainage, power and water.', link: '/guides/industrial-plot-checklist-before-buying/', label: 'Plot checklist' },
+  { t: 'Appoint your architect and consultants', d: 'They prepare the layout and drawings and handle approvals. Bring the contractor in early to check buildability and cost.', link: '/guides/factory-plot-layout-planning/', label: 'Layout planning' },
+  { t: 'Line up the approvals', d: 'Building plan, pollution consents where needed, fire NOC, factory licence and power connection. Plan them alongside construction.', link: '/guides/approvals-to-start-a-factory-in-gujarat/', label: 'Approvals map' },
+  { t: 'Budget the whole job', d: 'Not just the building: levelling, wall, floor, roads, drains, utilities, fire system, fees and a contingency.', link: '/guides/new-factory-construction-budget-checklist/', label: 'Budget checklist' },
+  { t: 'Secure the plot', d: 'A precast compound wall from our own plant goes up fast and keeps material and machinery safe from the first week.', link: '/compound-wall-cost-calculator/', label: 'Wall cost calculator' },
+  { t: 'Build: foundations to roof', d: 'Foundations, shed or building, floor, roads and drains, by one team with a daily progress report to you.', link: '/services/factory-construction/', label: 'Factory construction' },
+  { t: 'Utilities, fire system and hand-over', d: 'Piping, equipment foundations and erection, hydrants and sprinklers, testing and documents, ready for inspection and start-up.', link: '/services/fire-fighting/', label: 'Fire fighting systems' },
+];
+
+const areas = [
+  { name: 'Nandesari GIDC', href: '/locations/nandesari/', fit: 'Chemical units. Our home base since 1996, with many running chemical clients.' },
+  { name: 'Manjusar GIDC', href: '/locations/manjusar/', fit: 'New plots for factories, sheds and warehouses. We have worked next door at Lamdapura.' },
+  { name: 'Savli GIDC', href: '/locations/savli/', fit: 'Greenfield units on open plots, often with large sheds.' },
+  { name: 'Karjan', href: '/locations/karjan/', fit: 'On NH48 towards Bharuch; suits workshops, factories and storage. Past client: Belex.' },
+  { name: 'Por–Ramangamdi', href: '/locations/por/', fit: 'South of the city on NH48; factories, workshops and warehouses.' },
+  { name: 'Waghodia GIDC', href: '/locations/waghodia/', fit: 'Chemical, pharma and engineering units, new plots and expansions.' },
+  { name: 'Makarpura GIDC', href: '/locations/makarpura/', fit: 'Inside the city; mostly built-up plots, often bought with an existing shed to upgrade.' },
+  { name: 'Dahej (Bharuch)', href: '/locations/dahej/', fit: 'Large chemical and petrochemical sites on the coast. We are working there now.' },
+];
+
+const faqs = [
+  { q: 'Where should I set up a factory near Vadodara?', a: 'It depends on your industry, plot size and transport. Chemical units often choose Nandesari or Dahej; new manufacturing units often choose Savli, Manjusar or Waghodia; highway-linked units look at Karjan and Por. We can visit shortlisted plots with you.' },
+  { q: 'Can you check a plot before I buy it?', a: 'Yes. Our engineer visits the plot with you, free, and explains what will affect construction cost and time.' },
+  { q: 'Do you handle the approvals?', a: 'Your architect and consultants handle approvals. We build to the approved drawings, install the systems inspections check, and provide test records.' },
+  { q: 'Can one contractor build the whole factory?', a: 'Yes. Compound wall, foundations, shed or building, floor, roads, drains, piping, equipment erection and fire fighting from one team.' },
+  { q: 'What should I build first on a new plot?', a: 'Usually the compound wall and site levelling, then foundations and the building. Underground fire mains and drains go in before roads and floors.' },
+  { q: 'How do I get a quote for a new factory?', a: 'Send your plot location and size, and drawings if you have them. After a free site visit we send an itemised quote.' },
+  { q: 'How will I know how construction is going?', a: 'You get a daily progress report every evening with manpower, measured work and equipment on site.' },
+];
+
+const schema = [
+  { '@type': 'HowTo', name: 'How to set up a factory in Vadodara', step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.t, text: s.d, url: new URL(s.link, Astro.site).href })) },
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@type': 'Service', name: 'New factory construction in Vadodara', serviceType: 'Factory construction', url, areaServed: { '@type': 'City', name: 'Vadodara' }, provider: { '@id': new URL('#business', Astro.site).href } },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: Astro.site?.href },
+    { '@type': 'ListItem', position: 2, name: 'Setting up a factory in Vadodara', item: url },
+  ] },
+];
+---
+<Base title="How to Set Up a Factory in Vadodara: Plot to Production" description="Setting up a new factory near Vadodara? The steps from choosing a GIDC plot to start-up: plot checks, approvals, layout, budget and building. Free plot check." schema={schema}>
+  <section class="hero blueprint dark">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Setting up a factory</span></nav>
+      <span class="eyebrow">New units · Vadodara · Since {FOUNDED}</span>
+      <h1>Setting Up a New Factory in Vadodara? Start Here.</h1>
+      <ul class="hooks">
+        <li>The seven steps from choosing a plot to starting production</li>
+        <li>Which estate suits which industry: Nandesari, Manjusar, Savli, Karjan, Por, Waghodia, Makarpura</li>
+        <li>A free plot check before you buy, from a contractor with {YEARS} years in these estates</li>
+      </ul>
+      <div class="btn-row">
+        <a href="#quote" class="btn btn-primary">Book a Free Plot Check</a>
+        <a href={wa} class="btn btn-ghost" target="_blank" rel="noopener">💬 WhatsApp Your Plot Details</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>What every new factory owner asks first</h2>
+      <p class="lead">Where should we build? Which plot? What approvals? How much will it really cost, and how long will it take? Most first-time owners answer these one at a time, and find the expensive mistakes after the foundations are cast.</p>
+      <p>We have built for Gujarat’s industries since {FOUNDED}, for clients such as {clients.join(' and ')}, from our base in Nandesari. This page puts the whole journey in order, with a guide for each step, so the decisions that fix your cost and schedule are made at the right time.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <span class="eyebrow">Plot to production</span>
+      <h2>The 7 steps to set up a factory in Vadodara</h2>
+      <ol class="road">
+        {steps.map((s) => <li><b>{s.t}</b><p>{s.d}</p><a href={s.link}>{s.label} →</a></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Choosing the area</span>
+      <h2>Which industrial area suits your factory?</h2>
+      <div class="grid g4 areas">
+        {areas.map((a) => <a class="card area" href={a.href}><h3>{a.name}</h3><p>{a.fit}</p><span>See the area →</span></a>)}
+      </div>
+      <p class="small">More about each estate: <a href="/guides/gidc-industrial-estates-vadodara/">GIDC industrial estates in Vadodara</a>. Plot rules and allotment are set by GIDC and the local authority; confirm them with your architect.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">What we do for new units</span>
+        <h2>One team from empty plot to start-up</h2>
+        <ul class="ticks">
+          <li><b>Free plot check</b> before you buy, and a free site visit after</li>
+          <li><b>Precast compound wall</b> from our own plant, from ₹65 per sq ft</li>
+          <li><b>Foundations, shed or building, floor</b>, built to your approved drawings</li>
+          <li><b>Roads, drains and site levelling</b> planned with the layout</li>
+          <li><b>Utility piping, equipment erection, fire fighting</b>, tested and documented</li>
+          <li><b>Itemised quote</b> and a <a href="/daily-progress-report/">daily progress report</a> through the job</li>
+        </ul>
+      </div>
+      <div class="card offer">
+        <span class="tag">New unit?</span>
+        <h3>Get a free plot check</h3>
+        <p>Tell us the area and plot size. Our engineer visits with you, looks at access, levels, soil and drainage, and tells you what will drive your construction cost and time. No obligation.</p>
+        <div class="btn-row"><a href={wa} class="btn btn-primary" target="_blank" rel="noopener">💬 WhatsApp plot details</a><a href={company.phoneHref} class="btn btn-outline">📞 {company.phone}</a></div>
+      </div>
+    </div>
+  </section>
+
+  <FaqList faqs={faqs} heading="Setting up a factory in Vadodara: FAQs" open={3} />
+
+  <section class="section dark blueprint" id="quote">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">Free plot check · Free site visit</span>
+        <h2>Planning a new factory? Talk to us before you build.</h2>
+        <p class="lead">Share your area, plot size and industry. We will visit, advise on the construction side and send an itemised quote, free.</p>
+      </div>
+      <SiteVisitForm />
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero { padding: 48px 0 64px; }
+  .crumbs { font-size: 14px; margin-bottom: 18px; color: var(--navy-soft); }
+  .crumbs a { color: var(--navy-soft); }
+  .hooks { margin: 18px 0 24px; padding-left: 0; list-style: none; }
+  .hooks li { padding: 4px 0 4px 28px; position: relative; font-size: 18px; }
+  .hooks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange-light); font-weight: 700; }
+  .narrow { max-width: 860px; }
+  .road { list-style: none; counter-reset: s; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .road li { counter-increment: s; background: #fff; border-radius: var(--radius); padding: 20px; border-top: 4px solid var(--accent); }
+  .road li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; font-family: var(--head); font-weight: 700; margin-bottom: 10px; }
+  .road b { font-family: var(--head); font-size: 20px; display: block; }
+  .road p { margin: 6px 0 10px; font-size: 15px; }
+  .road a { color: var(--orange); font-weight: 600; }
+  .area { text-decoration: none; color: var(--ink); border-left: 4px solid var(--accent); }
+  .area h3 { font-size: 21px; margin-bottom: 6px; }
+  .area p { font-size: 15px; margin: 0 0 8px; }
+  .area span { color: var(--orange); font-weight: 600; }
+  .small { font-size: 14px; margin-top: 16px; }
+  .two { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
+  .ticks { list-style: none; padding: 0; }
+  .ticks li { padding: 6px 0 6px 28px; position: relative; }
+  .ticks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+  .offer { border-top: 4px solid var(--accent); }
+  .offer .tag { background: var(--navy); color: #fff; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 4px 8px; border-radius: 4px; }
+  .offer h3 { margin-top: 12px; }
+  @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+</style>

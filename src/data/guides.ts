@@ -607,8 +607,112 @@ guides.push(
   },
 );
 
+// ---------- new-unit guides (20 Dec 2026): for companies setting up a new factory around Vadodara ----------
+// They answer what a first-time factory builder searches before choosing a contractor, and lead to
+// /setting-up-a-factory-in-vadodara/. Approvals are named in general terms; consultants confirm the details.
+guides.push(
+  {
+    slug: 'industrial-plot-checklist-before-buying',
+    title: 'Industrial Plot Checklist Before You Buy | Vadodara',
+    description: 'Buying an industrial or GIDC plot near Vadodara? Check these before you pay: access, levels, soil, drainage, power, water, shape, neighbours and expansion room.',
+    h1: 'Buying an Industrial Plot near Vadodara? 10 Checks Before You Pay',
+    intro: 'The plot decides a large part of what your factory will cost and how fast it can be built. Problems that are cheap to spot before buying become expensive after. These are the checks a contractor makes on a plot, in plain language, so you can make them before you commit.',
+    blocks: [
+      { h: '1. Access for heavy vehicles', p: 'Can a loaded trailer, a crane and a ready-mix truck reach the plot and turn inside it? Narrow approach roads and tight corners slow every delivery for the life of the factory.' },
+      { h: '2. Plot levels', p: 'A plot lower than the road or its neighbours collects rain. Filling and raising it is a real cost. Ask for, or take, a level survey before buying.' },
+      { h: '3. Ground conditions', p: 'Soft, filled or black cotton soil changes foundation design and cost. A soil investigation before you finalise the building is money well spent.' },
+      { h: '4. Drainage and outfall', p: 'Where will storm water go? A plot with no planned outfall needs extra drains and sometimes a sump.' },
+      { h: '5. Power and water', p: 'Check the distance to the nearest electricity supply and the load available, and how water will be supplied. Both affect your start-up date.' },
+      { h: '6. Shape and usable area', p: 'Odd-shaped plots lose area to setbacks and turning space. Check how much of the plot can actually be built on once margins, roads and the fire tank are placed.' },
+      { h: '7. Room to expand', p: 'Most units grow. A plot that fits only the first building forces a move later.' },
+      { h: '8. Neighbours and estate type', p: 'A chemical estate, an engineering estate and an open plot near a highway suit different industries. Check that your process fits the estate.' },
+      { h: '9. Existing structures and services', p: 'Old foundations, buried pipes or cables, and overhead lines on a resale plot add cost and safety risk. Look for them before you buy.' },
+      { h: '10. Boundary and security', p: 'Is the boundary marked and secure? A precast compound wall can secure an open plot quickly once you own it.' },
+      { h: 'Get a free plot check', p: 'Before you buy, our engineer can visit the plot with you and point out what will affect construction cost and time. It is free and there is no obligation.' },
+    ],
+    faqs: [
+      { q: 'Can you check a plot before I buy it?', a: 'Yes. Our engineer visits the plot with you and explains what will affect construction cost and time, free.' },
+      { q: 'Does a low-lying plot cost more to build on?', a: 'Usually yes, because it needs filling, compaction and better drainage before the building starts.' },
+    ],
+    services: ['factory-construction', 'civil-works', 'precast-compound-wall'],
+    updated: '2026-12-20',
+  },
+  {
+    slug: 'approvals-to-start-a-factory-in-gujarat',
+    title: 'Approvals to Start a Factory in Gujarat: Who Handles What',
+    description: 'Approvals a new factory in Gujarat usually needs: plot, building plan, pollution consent, fire NOC, factory licence, power and GST, and who handles each.',
+    h1: 'Approvals to Start a Factory in Gujarat: A Plain-Language Map',
+    intro: 'First-time factory owners often worry most about approvals. Most of them are handled by your architect and consultants, but the construction schedule has to fit around them. This is a plain-language map of the usual approvals and who normally handles each. Requirements depend on your industry and location, so always confirm with your consultant.',
+    blocks: [
+      { h: 'Land and plot allotment', p: 'For a GIDC plot, allotment and lease terms come from GIDC. For private land, land use must permit industry. Your lawyer or consultant handles this.' },
+      { h: 'Building plan approval', p: 'Your architect prepares the drawings and gets the plan approved by the estate or local authority. Construction should follow the approved drawings.' },
+      { h: 'Pollution control consents', p: 'Many industries need consent from the Gujarat Pollution Control Board before building (Consent to Establish) and before operating (consolidated consent). Your environment consultant handles these; some civil works, such as ETP structures, follow from them.' },
+      { h: 'Fire NOC', p: 'The fire system is designed by a fire consultant and checked before the NOC. The contractor installs and pressure-tests it. Planning it from day one avoids delaying start-up.' },
+      { h: 'Factory licence and plan approval', p: 'Factories come under the state’s industrial safety and health department, which approves factory plans and issues the licence. Your consultant prepares the application.' },
+      { h: 'Electricity connection', p: 'Around Vadodara, power comes from the state distribution company. Apply early, because the connection often sets the start-up date.' },
+      { h: 'Business registrations', p: 'GST registration and Udyam (MSME) registration are online and quick, but needed before you buy and sell.' },
+      { h: 'Where the contractor fits', p: 'The contractor builds to the approved drawings, installs systems the approvals depend on (fire fighting, drainage, ETP civil) and provides test records for inspections. A contractor who plans the work around the approval sequence saves weeks.' },
+    ],
+    faqs: [
+      { q: 'Does the contractor get the approvals?', a: 'Usually your architect and consultants handle approvals. The contractor builds to approved drawings and provides the test records inspections need.' },
+      { q: 'Which approvals delay start-up most often?', a: 'Commonly the fire NOC and the power connection, because they are left to the end. Plan both from day one.' },
+    ],
+    services: ['factory-construction', 'fire-fighting', 'epc'],
+    updated: '2026-12-20',
+  },
+  {
+    slug: 'factory-plot-layout-planning',
+    title: 'Factory Plot Layout Planning: A Guide for New Units',
+    description: 'How to lay out a factory plot: building position, truck movement, storage, utilities, fire tank, drainage and room to expand. Plan it before you build.',
+    h1: 'Factory Plot Layout Planning: Get It Right Before the First Foundation',
+    intro: 'Once the first foundation is cast, the layout of your plot is almost fixed for good. A few hours of planning at the start decides how smoothly trucks, material and people move for decades. Here is how to think about it.',
+    blocks: [
+      { h: '1. Start from the process', p: 'Follow the material: where raw material arrives, where it is stored, where it is processed and where finished goods leave. The building and yard should follow that flow.' },
+      { h: '2. Truck movement', p: 'Plan the gate, the turning circle and where trucks wait and load. Trucks should not need to reverse long distances or block the gate.' },
+      { h: '3. Building position', p: 'Place the building to leave the setbacks, the truck yard and a clear area for the next expansion, usually at one end of the building.' },
+      { h: '4. Utilities together', p: 'Group the electrical room, compressor room, water tanks and the fire water tank and pump house where pipes and cables run short and maintenance is easy.' },
+      { h: '5. Storage and hazards', p: 'Keep flammable or chemical storage where the rules and your consultant require it, with access for fire tenders.' },
+      { h: '6. Drainage and levels', p: 'Set finished levels so water flows away from buildings to planned drains and the outfall.' },
+      { h: '7. Office, parking and people', p: 'Separate visitor and staff movement from trucks where you can. It is safer and keeps the yard working.' },
+      { h: '8. The boundary first', p: 'Fix the boundary and gate positions early. A precast compound wall can go up before the main building and secure the site.' },
+    ],
+    faqs: [
+      { q: 'Who prepares the plot layout?', a: 'Your architect draws it. We review it from the construction side on the free site visit: truck access, levels, drainage and expansion.' },
+      { q: 'How much space should I leave for expansion?', a: 'Enough for at least one more building bay or a second building, with truck access kept clear.' },
+    ],
+    services: ['factory-construction', 'industrial-shed-construction', 'civil-works'],
+    updated: '2026-12-20',
+  },
+  {
+    slug: 'new-factory-construction-budget-checklist',
+    title: 'New Factory Construction Budget: What to Include',
+    description: 'Budget checklist for a new factory in Gujarat: site work, compound wall, building, floor, roads, drains, utilities, fire system, fees and contingency.',
+    h1: 'Budgeting a New Factory: The Construction Items People Forget',
+    intro: 'Most factory budgets start with the building cost per sq ft and miss half of what it takes to start production. Here is the full list of construction items to budget for, so the money does not run out before the plant is ready.',
+    blocks: [
+      { h: 'Site and plot', list: ['Survey and soil investigation', 'Levelling, filling and compaction', 'Compound wall and gate (our precast walls start from ₹65 per sq ft)', 'Temporary power, water and site office'] },
+      { h: 'Buildings', list: ['Production shed or building: structure, roof, walls', 'Foundations, including machine foundations', 'Industrial floor slab designed for your loads', 'Office, toilets, stores, security cabin'] },
+      { h: 'Site works', list: ['Internal roads and truck yard', 'Storm water drains and culverts', 'Parking and pedestrian paths', 'Landscaping where the estate requires it'] },
+      { h: 'Utilities', list: ['Electrical room, cabling and earthing (by your electrical contractor)', 'Water tanks, pumps and plumbing', 'Compressed air or process utility piping', 'ETP or other civil works your consents require'] },
+      { h: 'Fire and safety', list: ['Fire water tank and pump house', 'Hydrant system, and sprinklers where required', 'Safe access, handrails and platforms'] },
+      { h: 'Soft costs', list: ['Architect, structural and fire consultants', 'Approval and connection fees', 'Testing and inspections', 'A contingency for changes'] },
+      { h: 'How to use this list', p: 'Give the list to every contractor you consider and ask which items their quote covers. Quotes that look cheap usually leave items out. We send an itemised quote after a free site visit, so you can see exactly what is included.' },
+    ],
+    faqs: [
+      { q: 'What is the cost to build a factory in Vadodara?', a: 'It depends on the building, loads, site and utilities. Use this list to compare quotes, and ask us for an itemised quote after a free site visit.' },
+      { q: 'What do new factory budgets most often miss?', a: 'Site levelling, roads and drains, the fire water tank and pump house, machine foundations and consultant fees.' },
+    ],
+    services: ['factory-construction', 'epc', 'precast-compound-wall'],
+    updated: '2026-12-20',
+  },
+);
+
 // ---------- quick answers: direct 50–80 word answers shown first on each guide ----------
 const ANSWERS: Record<string, string> = {
+  'industrial-plot-checklist-before-buying': 'Before buying an industrial plot near Vadodara, check heavy-vehicle access, plot levels against the road, ground conditions, drainage and outfall, power and water supply, shape and usable area after setbacks, room to expand, whether the estate suits your industry, old structures or buried services, and the boundary. Each one changes construction cost and time. A contractor’s site visit before you buy can spot them.',
+  'approvals-to-start-a-factory-in-gujarat': 'A new factory in Gujarat usually needs plot allotment or land-use clearance, building plan approval, pollution control consents where the industry requires them, a fire NOC, factory plan approval and licence, an electricity connection, and GST and Udyam registration. Architects and consultants handle most approvals; the contractor builds to approved drawings and installs the systems inspections check. Confirm requirements for your industry with your consultant.',
+  'factory-plot-layout-planning': 'Plan a factory plot by following the material flow from arrival to dispatch, then fixing the gate, truck turning and loading areas, the building position with setbacks and expansion room, grouped utilities and the fire water tank, safe storage for hazardous material, site levels and drainage, and separate routes for people and trucks. Fix the boundary early; the layout is almost permanent once foundations are cast.',
+  'new-factory-construction-budget-checklist': 'A new factory construction budget should cover site work (survey, soil test, levelling, compound wall), buildings (structure, foundations, machine bases, floor, office), site works (roads, yard, drains), utilities, the fire system (tank, pump house, hydrants, sprinklers), consultants, approvals, testing and a contingency. Budgets based only on building cost per sq ft usually miss roads, drains, fire systems and foundations.',
   'industrial-construction-vadodara-guide': 'Industrial construction in Vadodara mostly happens in the GIDC estates: Nandesari, Ranoli, Makarpura, Waghodia, Savli, Manjusar and Por–Ramangamdi. The usual sequence is plot and boundary, approvals, foundations, structure, floors and roads, services and fire fighting, then testing. Cost depends on structure, loads, foundations and services; time depends mostly on planning, the number of contractors and daily progress control.',
   'what-is-industrial-construction': 'Industrial construction is building facilities where goods are made, processed or stored: factories, chemical and pharma plants, warehouses and utility buildings, plus their roads, drains, foundations and fire systems. It differs from commercial and residential work through heavy loads, process services, equipment foundations, work beside live plants under permits, and schedules tied to production start.',
   'warehouse-construction-cost-per-sq-ft-vadodara': 'Warehouse construction cost per sq ft in Vadodara depends on six things: the structure (PEB or conventional steel) and its steel weight, clear height, floor loads from forklifts and racking, docks, yard and roads, the fire system, and plot work such as levelling, drains and the compound wall. Compare quotes by what they include, then get an itemised quote after a site visit.',

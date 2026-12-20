@@ -27,6 +27,7 @@ const allServices = serviceGroups.flatMap((g) => g.services.map((s) => s.name));
       <select name="service">
         <option value="">Select…</option>
         {allServices.map((s) => <option>{s}</option>)}
+        <option>New factory setup (plot to production)</option>
         <option>Not sure / multiple</option>
       </select>
     </label>
