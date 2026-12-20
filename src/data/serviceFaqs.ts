@@ -85,7 +85,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   ],
   'plant-maintenance': [
     { q: 'What does plant maintenance include?', a: 'Mechanical maintenance, piping repairs and modifications, civil repairs, structural modifications and support during shutdowns.' },
-    { q: 'Do you offer annual maintenance contracts (AMC)?', a: 'Contact us to discuss what your plant needs.' },
+    { q: 'What is an annual rate contract (ARC)?', a: 'A contract with agreed unit rates for a year. Your team raises a work order for each job and work starts quickly, with measured billing against the agreed rates.' },
     { q: 'Can you respond to small jobs quickly?', a: 'We are based in Nandesari, Vadodara, close to the main industrial estates. Talk to us about your plant’s needs.' },
     { q: 'Do you work in chemical plants?', a: 'Yes. Chemical and industrial gas plants are our main maintenance clients.' },
   ],
@@ -94,5 +94,23 @@ export const serviceFaqs: Record<string, Faq[]> = {
     { q: 'How early should we plan a shutdown with a contractor?', a: 'As early as possible, so the scope, material and crew are ready before the plant stops.' },
     { q: 'Can you supply a large crew for a shutdown?', a: 'We deploy our own crew sized to the job. Tell us the scope and dates and we’ll tell you honestly what we can deploy.' },
     { q: 'How will we know shutdown progress?', a: 'Through a daily progress report: manpower, work done and equipment.' },
+  ],
+  'industrial-painting': [
+    { q: 'Why does surface preparation matter so much?', a: 'Most coating failures come from paint applied over rust, mill scale, oil or damp concrete. Proper preparation is what makes the coating last.' },
+    { q: 'Can you paint tanks and pipelines with colour coding?', a: 'Yes, with the colour coding your plant uses.' },
+    { q: 'Is epoxy flooring suitable for chemical areas?', a: 'Chemical-resistant epoxy systems are used in many chemical and pharma areas. The right system depends on the chemicals and traffic; we follow your specification.' },
+    { q: 'Can painting be done during a shutdown?', a: 'Yes, planned into the shutdown schedule so it does not hold up start-up.' },
+  ],
+  'electrical-work': [
+    { q: 'Do you install cable trays and trenches?', a: 'Yes, cable trays with supports, and RCC cable trenches built with the civil work.' },
+    { q: 'Do you do earthing and lighting?', a: 'Yes, earthing systems and plant, shed and area lighting.' },
+    { q: 'Can you do electrical work for a new factory?', a: 'Yes, as part of the whole job with civil, steel, piping and fire fighting, or as a separate package.' },
+    { q: 'Do you test and document the work?', a: 'Yes. Work is tested and documented before hand-over.' },
+  ],
+  'design-support': [
+    { q: 'Do you prepare fabrication drawings?', a: 'Yes, fabrication drawings and bar bending schedules for the work we build.' },
+    { q: 'Do you provide as-built drawings?', a: 'Yes, at hand-over.' },
+    { q: 'Do you work with our architect?', a: 'Yes. Your architect and structural consultant lead the design; we support, coordinate and check buildability.' },
+    { q: 'Can you design a control room or lab inside a plant?', a: 'Yes, the layout and the construction, coordinated with your process and safety requirements.' },
   ],
 };

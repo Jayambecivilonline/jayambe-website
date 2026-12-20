@@ -119,9 +119,9 @@ export const serviceSeo: Record<string, ServiceSeo> = {
     areas: ['vadodara', 'makarpura', 'manjusar', 'halol', 'waghodia', 'dahej'],
   },
   'plant-maintenance': {
-    keyword: 'plant maintenance contractor in Vadodara',
+    keyword: 'plant maintenance and annual rate contract in Vadodara',
     about: [
-      'We provide mechanical, piping, civil and structural maintenance for running chemical and process plants around Vadodara, working safely under your permit-to-work system.',
+      'We provide mechanical, piping, civil and structural maintenance for running chemical and process plants around Vadodara, working safely under your permit-to-work system. Many plants keep us on an annual rate contract (ARC), with agreed rates for the year, so jobs start on a work order instead of a new quotation each time.',
       'Some of our clients have worked with us for decades. Sicgil India has been a client since 1996, because a contractor who knows your plant is worth more than a cheaper one who doesn’t.',
     ],
     areas: ['vadodara', 'nandesari', 'padra', 'waghodia'],
@@ -133,5 +133,29 @@ export const serviceSeo: Record<string, ServiceSeo> = {
       'Our own skilled crew and a daily progress report help you finish inside the shutdown window. Over the years we have done jobs at chemical plants and oil and petrochemical sites.',
     ],
     areas: ['vadodara', 'nandesari', 'padra', 'dahej'],
+  },
+  'industrial-painting': {
+    keyword: 'industrial painting and epoxy flooring contractor in Vadodara',
+    about: [
+      'We carry out industrial painting and anti-corrosion coating for structures, pipe racks, platforms, sheds, tanks and pipelines, and epoxy flooring for production, store and process areas, in plants across Vadodara and Gujarat.',
+      'In chemical plants, fumes and spills attack steel and floors fast. We prepare surfaces properly and apply the coating system your specification calls for, and we can repaint in running plants under your permit system.',
+    ],
+    areas: ['vadodara', 'nandesari', 'padra', 'dahej'],
+  },
+  'electrical-work': {
+    keyword: 'industrial electrical contractor in Vadodara',
+    about: [
+      'We do industrial electrical work for plants and factories around Vadodara: cable laying and termination, cable trays and trenches, earthing, lighting, and installation of panels and distribution boards.',
+      'Because the same team does the civil, steel and piping work, cable routes, trenches and sleeves are planned before the concrete is poured, so finished work is not broken to run cables.',
+    ],
+    areas: ['vadodara', 'nandesari', 'makarpura', 'savli'],
+  },
+  'design-support': {
+    keyword: 'structural and interior design support in Vadodara',
+    about: [
+      'We provide structural drawing support for sheds, platforms, pipe racks and small buildings, and interior layouts for factory offices, control rooms, labs and stores, working with your architect and structural consultant.',
+      'Drawings are checked for buildability by the team that will build them, so clashes and hard-to-build details are found while they cost nothing to change.',
+    ],
+    areas: ['vadodara', 'nandesari', 'manjusar', 'savli'],
   },
 };

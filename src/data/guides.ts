@@ -753,8 +753,32 @@ guides.push(
   },
 );
 
+// ---------- coating guide (21 Dec 2026): owner confirmed industrial painting / anti-corrosion coating ----------
+guides.push({
+  slug: 'anti-corrosion-coating-chemical-plants',
+  title: 'Corrosion-Resistant Coating for Chemical Plants: A Guide',
+  description: 'How to protect steel and concrete in chemical plants: surface preparation, coating systems, chemical-resistant floors and linings, and when to repaint.',
+  h1: 'Corrosion-Resistant Coating for Steel and Concrete in Chemical Plants',
+  intro: 'In a chemical plant, corrosion is not a cosmetic problem. Rusting pipe racks, platforms and tank shells lose strength, and damaged concrete under spills breaks down from the surface inwards. The right coating, applied the right way, is the cheapest protection a plant can buy.',
+  blocks: [
+    { h: '1. Surface preparation is most of the job', p: 'Coatings fail when applied over rust, mill scale, oil, salts or damp concrete. Cleaning to the level your specification asks for is what makes a coating last.' },
+    { h: '2. Choose the system for the environment', p: 'Splash zones, fume areas, outdoor coastal sites and hot surfaces need different primer and topcoat systems. The coating maker’s data and your specification set the system.' },
+    { h: '3. Film thickness and coats', p: 'Each coat has a specified thickness. Too thin and it fails early; skipping a coat to save time shortens the life of the whole system.' },
+    { h: '4. Concrete in chemical areas', p: 'Floors, drains, pits and dyke walls that meet acids or solvents need chemical-resistant epoxy coatings or acid-resistant lining, chosen for the chemicals involved.' },
+    { h: '5. Work in running plants', p: 'Repainting usually happens around production or in shutdowns. Plan access, permits and curing time so the job finishes inside the window.' },
+    { h: '6. Inspect and touch up', p: 'Small breaks in a coating become rust spots. Regular inspection and early touch-up cost far less than full repainting.' },
+  ],
+  faqs: [
+    { q: 'How often should steel in a chemical plant be repainted?', a: 'It depends on the environment and the coating system. Regular inspection and early touch-up extend the life of the whole system.' },
+    { q: 'Do you do anti-corrosion painting and acid-resistant lining?', a: 'Yes: industrial painting and anti-corrosion coating, epoxy flooring and acid-resistant lining, in running plants under permit.' },
+  ],
+  services: ['industrial-painting', 'plant-maintenance', 'structural-steel'],
+  updated: '2026-12-21',
+});
+
 // ---------- quick answers: direct 50–80 word answers shown first on each guide ----------
 const ANSWERS: Record<string, string> = {
+  'anti-corrosion-coating-chemical-plants': 'To protect steel and concrete in a chemical plant, prepare surfaces properly (most coating failures start with rust, mill scale, oil or damp concrete), choose a coating system rated for the environment, apply every coat at the specified thickness, use chemical-resistant epoxy or acid-resistant lining where chemicals reach concrete, plan repainting around production, and inspect and touch up early.',
   'epc-contractor-vs-civil-contractor': 'A civil contractor builds only the civil work (excavation, foundations, RCC, floors, roads, drains) to someone else’s design, while other contractors do steel, piping and equipment. An EPC contractor takes responsibility for engineering input, procurement and construction of the whole scope under one contract. The real difference is who manages the gaps between trades and owns the overall schedule.',
   'factory-civil-boq-checklist': 'A complete civil BOQ for factory construction covers earthwork by depth, PCC and RCC by member and grade, reinforcement by weight, formwork, equipment foundations with anchor bolts and grouting, floors with base layers and joints, roads, drains, trenches and the compound wall, plus items quotes often skip: sleeves for future services, curing, testing, temporary works and making good.',
   'industrial-plot-checklist-before-buying': 'Before buying an industrial plot near Vadodara, check heavy-vehicle access, plot levels against the road, ground conditions, drainage and outfall, power and water supply, shape and usable area after setbacks, room to expand, whether the estate suits your industry, old structures or buried services, and the boundary. Each one changes construction cost and time. A contractor’s site visit before you buy can spot them.',

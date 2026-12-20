@@ -98,6 +98,7 @@ export const serviceGroups: ServiceGroup[] = [
       { slug: 'epc', name: 'EPC Services', blurb: 'Engineering, procurement and construction under one contract.' },
       { slug: 'pre-construction', name: 'Pre-construction & Planning', blurb: 'Site study, scope, schedule and cost planning before work starts.' },
       { slug: 'procurement', name: 'Procurement', blurb: 'Sourcing of material and equipment to specification and on time.' },
+      { slug: 'design-support', name: 'Structural & Interior Design Support', blurb: 'Structural drawings and interior layouts for offices, control rooms and labs, coordinated with your consultants.' },
     ],
   },
   {
@@ -121,14 +122,16 @@ export const serviceGroups: ServiceGroup[] = [
       { slug: 'piping', name: 'Process & Utility Piping', blurb: 'Fabrication, erection and testing of plant piping.' },
       { slug: 'mechanical', name: 'Mechanical & Equipment Erection', blurb: 'Erection and alignment of tanks, vessels and rotating equipment.' },
       { slug: 'fire-fighting', name: 'Fire Fighting Systems', blurb: 'Hydrant, sprinkler and fire water network installation.' },
+      { slug: 'electrical-work', name: 'Industrial Electrical Work', blurb: 'Plant cabling, cable trays, earthing, lighting and panel installation.' },
     ],
   },
   {
     name: 'Maintenance',
     icon: '🔧',
     services: [
-      { slug: 'plant-maintenance', name: 'Plant Maintenance', blurb: 'Ongoing mechanical and civil maintenance for running plants.' },
+      { slug: 'plant-maintenance', name: 'Plant Maintenance & ARC', blurb: 'Ongoing maintenance for running plants, including annual rate contracts.' },
       { slug: 'shutdown', name: 'Shutdown & Turnaround', blurb: 'Planned shutdown jobs completed inside the window.' },
+      { slug: 'industrial-painting', name: 'Industrial Painting & Epoxy Flooring', blurb: 'Anti-corrosion coatings for steel, tanks and pipes, and epoxy floors.' },
     ],
   },
 ];
