@@ -186,7 +186,7 @@ export const servicePages: ServicePage[] = [
     hooks: ['Excavation, foundations and equipment pedestals', 'Roads, drainage and plant infrastructure', 'Measured quantities reported to you daily', free],
     question: 'How do you know your civil work is really progressing?',
     problems: ['Foundations wait for one more drawing', 'Progress is reported as “almost done” for weeks', 'Steel and piping teams wait on civil'],
-    scope: ['Excavation and earthwork', 'Foundations and equipment pedestals', 'RCC structures', 'Plant roads and drainage', 'Precast compound walls'],
+    scope: ['Excavation and earthwork', 'Foundations and equipment pedestals', 'Crane foundations for EOT and gantry cranes', 'RCC structures', 'Plant roads and drainage', 'Precast compound walls'],
     insight: { title: 'Civil is where most schedules quietly slip.', text: 'Every other trade waits for civil. That’s why we report measured quantities (cubic metres done, not “almost done”) every single day.' },
     faqs: [
       { q: 'What does your daily report include for civil work?', a: 'Manpower on site, measured work executed with quantities and units, and equipment deployed.' },

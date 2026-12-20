@@ -110,7 +110,7 @@ export const serviceGroups: ServiceGroup[] = [
       { slug: 'industrial-shed-construction', name: 'Industrial Shed Construction', blurb: 'Steel industrial sheds for factories, workshops and processing units.' },
       { slug: 'peb-structures', name: 'PEB Structures', blurb: 'Pre-engineered buildings: foundations, erection and roofing.' },
       { slug: 'warehouse-construction', name: 'Warehouse Construction', blurb: 'Warehouses and storage sheds for industrial and logistics use.' },
-      { slug: 'civil-works', name: 'Civil Works', blurb: 'Foundations, equipment pedestals, roads and drainage.' },
+      { slug: 'civil-works', name: 'Civil Works', blurb: 'Foundations, equipment pedestals, crane foundations, roads and drainage.' },
       { slug: 'structural-steel', name: 'Structural Steel Fabrication & Erection', blurb: 'Pipe racks, platforms, sheds and steel structures.' },
       { slug: 'precast-compound-wall', name: 'Precast Compound Walls', blurb: 'Compound walls made at our own precast plant, then delivered and installed on your site.' },
     ],

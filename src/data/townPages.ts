@@ -93,7 +93,7 @@ export const townServices: TownService[] = [
       'Steel and PEB industrial sheds',
       'Foundations, plinth and anchor bolts matched to the steel',
       'Roofing and wall cladding, gutters, ventilators and skylights',
-      'Crane runway beams and gantry girders',
+      'Foundations for EOT crane bays',
       'Mezzanine floors and platforms',
       'Industrial floor slab inside the shed',
       'Extensions to existing sheds',

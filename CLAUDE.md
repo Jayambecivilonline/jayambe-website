@@ -145,7 +145,7 @@ Supporting pages (About, Projects, Safety, Careers) end with the Phase 4 CTA ban
 - Remaining report keywords need owner confirmation first: industrial painting / corrosion coating, epoxy flooring, electrical work, structural/interior design support, annual rate contracts (ARC), crane gantry girders, ISO.
 
 ## Services confirmed by owner (21 Dec 2026)
-- **Confirmed:** industrial painting / anti-corrosion coating and epoxy flooring, industrial electrical work, structural & interior design support, annual rate contracts (ARC) for maintenance. **Not confirmed (don't claim):** crane gantry girders as a separate service, ISO certification.
+- **Confirmed:** industrial painting / anti-corrosion coating and epoxy flooring, industrial electrical work, structural & interior design support, annual rate contracts (ARC) for maintenance, **crane foundations** (22 Dec 2026: `/vadodara/crane-foundation/`; EOT crane bays, gantry crane rails, jib crane bases). **Not confirmed (don't claim):** crane gantry girders (steel), ISO certification.
 - New service pages (19 services in `serviceGroups` now): `/services/industrial-painting/` (Maintenance group), `/services/electrical-work/` (MEP & Utilities), `/services/design-support/` (Project Delivery). Plant Maintenance is now "Plant Maintenance & ARC". New keyword page `/vadodara/epoxy-flooring/`; new guide `anti-corrosion-coating-chemical-plants` (39 guides).
 - Wording limits: electrical page claims no licence class or HT work; design support says the client's architect and structural consultant approve the design (we support, coordinate and check buildability); coatings follow the client's specification or the coating maker's system.
 - Report keyword coverage now 82 of 95 (`scripts/keyword-coverage.cjs`).
