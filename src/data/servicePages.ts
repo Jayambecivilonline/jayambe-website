@@ -26,7 +26,7 @@ const daily = 'A daily progress report on your phone, every day of the job';
 export const servicePages: ServicePage[] = [
   {
     slug: 'epc',
-    title: 'EPC & Turnkey Industrial Contractor, Vadodara | Jay Ambe',
+    title: 'Turnkey Industrial Construction in Gujarat | EPC | Jay Ambe',
     description: 'EPC contractor for chemical, pharma and process plants in Gujarat. Engineering support, procurement and construction under one contract since 1996.',
     eyebrow: 'EPC services',
     headline: 'One Contract. One Team.',
@@ -45,7 +45,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'pre-construction',
-    title: 'Pre-construction Planning for Industrial Projects | Jay Ambe',
+    title: 'Industrial Project Planning & Management, Gujarat | Jay Ambe',
     description: 'Site study, scope, schedule and material planning before work starts, so your plant project doesn’t stop for “one more drawing.” Vadodara, Gujarat.',
     eyebrow: 'Pre-construction & planning',
     headline: 'Most Delays Are Decided',
@@ -121,7 +121,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'industrial-shed-construction',
-    title: 'Industrial Shed Contractor in Vadodara, Gujarat | Jay Ambe',
+    title: 'Industrial Shed Construction in Vadodara | Jay Ambe',
     description: 'Industrial shed construction in Vadodara and Gujarat: foundations, steel structure, roofing and cladding for factories, workshops and warehouses.',
     eyebrow: 'Industrial shed construction',
     headline: 'A Shed Is Simple.',
@@ -140,7 +140,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'peb-structures',
-    title: 'PEB Shed & Pre-Engineered Building, Vadodara | Jay Ambe',
+    title: 'PEB Structure Contractor in Vadodara | PEB Sheds | Jay Ambe',
     description: 'PEB (pre-engineered building) structures in Vadodara and Gujarat: foundations, erection, roofing and cladding for factories and warehouses.',
     eyebrow: 'PEB structures',
     headline: 'Pre-Engineered Buildings.',
@@ -256,7 +256,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'piping',
-    title: 'Process & Utility Piping Contractor, Gujarat | Jay Ambe',
+    title: 'Industrial Piping Contractor in Vadodara, Gujarat | Jay Ambe',
     description: 'Process and utility piping fabrication, erection and testing for chemical, pharma and gas plants in Gujarat. Own crew, tested and documented.',
     eyebrow: 'Process & utility piping',
     headline: 'A Leak at Start-Up',
@@ -294,7 +294,7 @@ export const servicePages: ServicePage[] = [
   },
   {
     slug: 'fire-fighting',
-    title: 'Fire Fighting System Contractor in Gujarat | Jay Ambe',
+    title: 'Industrial Fire Fighting Contractor in Vadodara | Jay Ambe',
     description: 'Fire hydrant, sprinkler and fire water network installation for plants and warehouses in Gujarat. Installed, pressure-tested and documented.',
     eyebrow: 'Fire fighting systems',
     headline: 'A Fire System That Fails Inspection Isn’t a System.',

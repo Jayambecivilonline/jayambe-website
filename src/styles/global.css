@@ -138,3 +138,6 @@ html.lenis, html.lenis body { height: auto; }
 
 /* magnetic buttons */
 .btn.mag { transform: translate3d(var(--mx, 0), var(--my, 0), 0); transition: transform .15s ease-out, background .15s; }
+
+/* keyword line inside an H1, above the sales headline */
+h1 .kicker { display: block; font-family: var(--body, Inter, sans-serif); font-size: clamp(14px, 1.6vw, 17px); font-weight: 600; letter-spacing: .02em; color: var(--orange-light); margin-bottom: 10px; line-height: 1.4; }

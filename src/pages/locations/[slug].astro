@@ -38,7 +38,7 @@ const schema = [
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>{page.name}</span></nav>
       <span class="eyebrow">{page.name} · Since {FOUNDED}</span>
-      <h1>{page.headline}</h1>
+      <h1><span class="kicker">{page.kicker ?? page.title.replace(/ \| Jay Ambe$/, '')}</span>{page.headline}</h1>
       <p class="lead">{page.intro}</p>
       <div class="btn-row"><a href="/contact/#site-visit" class="btn btn-primary">Book Free Site Visit</a><a href={company.phoneHref} class="btn btn-ghost">📞 {company.phone}</a></div>
     </div>

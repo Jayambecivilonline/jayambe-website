@@ -16,6 +16,26 @@ export function getStaticPaths() {
   return servicePages.map((p) => ({ params: { slug: p.slug }, props: { page: p } }));
 }
 const { page } = Astro.props;
+// Keyword line shown inside the H1 above the sales headline (targets from the Dec 2026 keyword report)
+const KICKER: Record<string, string> = {
+  epc: 'Turnkey & EPC Industrial Construction in Gujarat',
+  'pre-construction': 'Industrial Project Planning & Management in Gujarat',
+  procurement: 'Procurement for Industrial Projects in Gujarat',
+  'industrial-construction': 'Industrial Construction Contractor in Vadodara',
+  'factory-construction': 'Factory Construction Company in Vadodara',
+  'industrial-shed-construction': 'Industrial & Factory Shed Construction in Vadodara',
+  'peb-structures': 'PEB Structure Contractor in Vadodara',
+  'warehouse-construction': 'Warehouse Construction Company in Gujarat',
+  'civil-works': 'Industrial Civil Contractor in Vadodara & Gujarat',
+  'structural-steel': 'Structural Steel Contractor in Vadodara',
+  'precast-compound-wall': 'Precast Compound Wall Manufacturer in Vadodara · Fixed & Folding, 6 to 20 ft',
+  piping: 'Industrial & Process Piping Fabrication Contractor in Vadodara, Gujarat',
+  mechanical: 'Equipment & Storage Tank Erection Contractor in Gujarat',
+  'fire-fighting': 'Industrial Fire Fighting Contractor in Vadodara',
+  'plant-maintenance': 'Industrial Plant Maintenance Contractor in Vadodara',
+  shutdown: 'Shutdown & Turnaround Contractor in Gujarat',
+};
+const kicker = KICKER[page.slug];
 const all = serviceGroups.flatMap((g) => g.services);
 const name = all.find((s) => s.slug === page.slug)?.name ?? page.eyebrow;
 const related = all.filter((s) => s.slug !== page.slug).slice(0, 6);
@@ -93,7 +113,7 @@ const schema = [
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/services/">Services</a> › <span>{name}</span></nav>
       <span class="eyebrow">{page.eyebrow} · Vadodara, Gujarat · Since {FOUNDED}</span>
-      <h1>{page.headline} <span class="hl">{page.highlight}</span></h1>
+      <h1>{kicker && <span class="kicker">{kicker}</span>}{page.headline} <span class="hl">{page.highlight}</span></h1>
       <ul class="hooks">{page.hooks.map((h) => <li>{h}</li>)}</ul>
       <div class="btn-row">
         <a href="#quote" class="btn btn-primary">Get a Free Quote</a>

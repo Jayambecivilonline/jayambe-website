@@ -187,7 +187,7 @@ export const local: Record<string, Local> = {
     ],
   },
   'por/industrial-shed-construction': {
-    title: 'Industrial Shed Construction in Por GIDC | Jay Ambe',
+    title: 'Factory Shed Contractor in Por GIDC, Vadodara | Jay Ambe',
     description: 'Steel and PEB industrial sheds in Por–Ramangamdi GIDC near Vadodara, from foundations and steel to roofing, crane beams and floor.',
     h1: 'Industrial Shed Construction in Por',
     intro: 'Por–Ramangamdi GIDC has a mix of new and established units, and sheds here are often workshops, fabrication bays or production halls. We build steel and PEB sheds in Por from foundation to roof, with the steel weight and roofing specification written into the quote, so you can compare it honestly.',

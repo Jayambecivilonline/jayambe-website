@@ -9,6 +9,12 @@ export function getStaticPaths() {
   return industryPages.map((p) => ({ params: { slug: p.slug }, props: { page: p } }));
 }
 const { page } = Astro.props;
+const KICKER: Record<string, string> = {
+  'chemical-plants': 'Chemical Plant Construction Contractor in Gujarat',
+  'pharmaceutical-plants': 'Pharma Plant Civil Contractor in Vadodara & Gujarat',
+  'industrial-gas-plants': 'Industrial Gas Plant Contractor in Gujarat',
+  petrochemical: 'Petrochemical Civil Contractor in Gujarat',
+};
 const all = serviceGroups.flatMap((g) => g.services);
 const svcs = all.filter((s) => page.services.includes(s.slug));
 const url = new URL(`/industries/${page.slug}/`, Astro.site).href;
@@ -41,7 +47,7 @@ const schema = [
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/industries/">Industries</a> › <span>{page.name}</span></nav>
       <span class="eyebrow">{page.name} · Gujarat · Since {FOUNDED}</span>
-      <h1>{page.headline} <span class="hl">{page.highlight}</span></h1>
+      <h1><span class="kicker">{KICKER[page.slug] ?? `${page.name} construction contractor in Gujarat`}</span>{page.headline} <span class="hl">{page.highlight}</span></h1>
       <p class="lead">{page.intro}</p>
       <div class="btn-row"><a href="/contact/#site-visit" class="btn btn-primary">Book Free Site Visit</a><a href={company.whatsapp} class="btn btn-ghost" target="_blank" rel="noopener">💬 WhatsApp Us</a></div>
     </div>

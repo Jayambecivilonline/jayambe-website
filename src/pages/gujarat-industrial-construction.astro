@@ -1,0 +1,127 @@
+---
+// Gujarat hub: state-wide keywords from the Dec 2026 report (industrial construction company Gujarat,
+// turnkey industrial construction Gujarat, factory infrastructure development, single contractor
+// for civil + steel + piping). Lists only areas and clients already confirmed on the site.
+import Base from '../layouts/Base.astro';
+import FaqList from '../components/FaqList.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { company, FOUNDED, YEARS, serviceGroups, clientHistory } from '../data/site';
+import { locationPages } from '../data/seoPages';
+
+const url = new URL('/gujarat-industrial-construction/', Astro.site).href;
+const loc = (slug: string) => locationPages.find((l) => l.slug === slug)!;
+const belts = [
+  { name: 'Vadodara district', note: 'Our home: Nandesari, where our office is, and the estates around the city.', slugs: ['vadodara', 'nandesari', 'makarpura', 'manjusar', 'savli', 'waghodia', 'padra', 'karjan', 'por'] },
+  { name: 'Panchmahal', note: 'Halol GIDC, east of Vadodara.', slugs: ['halol'] },
+  { name: 'Bharuch district', note: 'Dahej on the coast, Ankleshwar and Bharuch. We are working in Dahej now.', slugs: ['bharuch', 'dahej', 'ankleshwar'] },
+];
+const running = clientHistory.filter((c) => c.running).map((c) => c.name + (c.place ? ` (${c.place})` : ''));
+
+const infra = [
+  'Site survey, levelling, filling and compaction',
+  'Precast compound wall from our own plant',
+  'RCC internal roads, truck yards and storm water drains',
+  'Foundations, factory buildings, sheds and PEB structures',
+  'Pipe racks, process and utility piping, equipment erection',
+  'Fire water tank, pump house, hydrants and sprinklers',
+];
+
+const faqs = [
+  { q: 'Do you work across Gujarat?', a: 'We work across Vadodara district, Halol in Panchmahal and Bharuch district, including Dahej and Ankleshwar, from our office in Nandesari, Vadodara.' },
+  { q: 'Can one contractor handle civil, steel and piping?', a: 'Yes. Civil works, structural steel, piping, mechanical erection and fire fighting are all done by our own team under one contract.' },
+  { q: 'Do you take turnkey (EPC) industrial projects in Gujarat?', a: 'Yes. We take EPC and turnkey jobs as well as item-rate work. Our turnkey vs item-rate guide explains the difference.' },
+  { q: 'Do you develop factory infrastructure on a new plot?', a: 'Yes: levelling, compound wall, roads, drains, foundations, buildings, utilities and the fire system.' },
+  { q: 'Which industries do you build for?', a: 'Mainly chemical, pharmaceutical, industrial gas and petrochemical plants, plus factories, sheds and warehouses.' },
+  { q: 'How do I get a quote?', a: 'Book a free site visit. Our engineer studies the site and drawings and sends an itemised quote.' },
+];
+
+const schema = [
+  { '@type': 'Service', name: 'Industrial construction in Gujarat', serviceType: 'Industrial construction', url,
+    areaServed: { '@type': 'State', name: 'Gujarat' }, provider: { '@id': new URL('#business', Astro.site).href } },
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: Astro.site?.href },
+    { '@type': 'ListItem', position: 2, name: 'Gujarat', item: url },
+  ] },
+];
+---
+<Base title="Industrial Construction Company in Gujarat | Jay Ambe" description={`Turnkey industrial construction across Gujarat since ${FOUNDED}: civil, steel, piping and fire fighting from one contractor, from Vadodara to Dahej and Ankleshwar.`} schema={schema}>
+  <section class="hero blueprint dark">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Gujarat</span></nav>
+      <span class="eyebrow">Gujarat · Since {FOUNDED}</span>
+      <h1><span class="kicker">Industrial Construction Company in Gujarat · Turnkey & Factory Infrastructure Development</span>One Contractor for Civil, Steel, Piping and Fire Fighting.</h1>
+      <ul class="hooks">
+        <li>{YEARS} years building for Gujarat’s chemical, pharma, gas and process plants</li>
+        <li>Turnkey or item-rate, from an empty plot to a running plant</li>
+        <li>Our own crew, with a daily progress report to you every evening</li>
+      </ul>
+      <div class="btn-row"><a href="#areas" class="btn btn-primary">Where we work</a><a href={company.phoneHref} class="btn btn-ghost">📞 {company.phone}</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>Turnkey industrial construction across Gujarat</h2>
+      <p class="lead">Most industrial projects in Gujarat need four or five trades: civil, structural steel, piping, mechanical erection and fire fighting. When each goes to a different contractor, the owner manages the gaps between them, and that is where schedules slip.</p>
+      <p>Jay Ambe Engineering Works has done all of these trades with its own team since {FOUNDED}, from Nandesari in Vadodara. We take projects as one turnkey contract or as item-rate work, for new plants, expansions inside running plants and new units. Clients running with us today include {running.join(', ')}.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="areas">
+    <div class="wrap">
+      <span class="eyebrow">Where we work</span>
+      <h2>Industrial areas we serve in Gujarat</h2>
+      <div class="grid g3">
+        {belts.map((b) => (
+          <div class="card belt">
+            <h3>{b.name}</h3>
+            <p>{b.note}</p>
+            <ul>{b.slugs.map((s) => <li><a href={`/locations/${s}/`}>{loc(s).name}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">New plots</span>
+        <h2>Factory infrastructure development</h2>
+        <p>On a new plot, the infrastructure around the building decides how quickly production can start. We plan and build it as one job:</p>
+        <ul class="ticks">{infra.map((i) => <li>{i}</li>)}</ul>
+        <p><a href="/setting-up-a-factory-in-vadodara/">Setting up a new factory? Start here →</a></p>
+      </div>
+      <div>
+        <span class="eyebrow">All trades</span>
+        <h2>Our services</h2>
+        <div class="svc-list">
+          {serviceGroups.map((g) => <div><b>{g.name}</b><ul>{g.services.map((s) => <li><a href={`/services/${s.slug}/`}>{s.name}</a></li>)}</ul></div>)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <FaqList faqs={faqs} heading="Industrial construction in Gujarat: FAQs" open={2} />
+  <CtaBand />
+</Base>
+
+<style>
+  .hero { padding: 48px 0 64px; }
+  .crumbs { font-size: 14px; margin-bottom: 18px; color: var(--navy-soft); }
+  .crumbs a { color: var(--navy-soft); }
+  .hooks { margin: 18px 0 24px; padding-left: 0; list-style: none; }
+  .hooks li { padding: 4px 0 4px 28px; position: relative; font-size: 18px; }
+  .hooks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange-light); font-weight: 700; }
+  .narrow { max-width: 860px; }
+  .belt { border-top: 4px solid var(--accent); }
+  .belt ul { padding-left: 18px; margin: 8px 0 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .ticks { list-style: none; padding: 0; }
+  .ticks li { padding: 6px 0 6px 28px; position: relative; }
+  .ticks li::before { content: '✓'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+  .svc-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .svc-list ul { padding-left: 18px; margin: 6px 0 0; }
+  @media (max-width: 900px) { .two, .svc-list { grid-template-columns: 1fr; } }
+</style>

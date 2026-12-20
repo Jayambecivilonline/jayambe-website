@@ -99,6 +99,7 @@ export type LocationPage = {
   nearby?: string[];        // real clients in neighbouring areas, shown when `clients` is empty
   focus?: string[];         // services most relevant to this area (slugs)
   sections?: { h: string; p: string }[];   // deeper local content (unique per location)
+  kicker?: string;          // keyword line in the H1 (defaults to the title without the brand)
   faqs?: Faq[];             // extra location-specific FAQs
 };
 
@@ -117,6 +118,7 @@ export const locationPages: LocationPage[] = [
     slug: 'nandesari',
     name: 'Nandesari GIDC',
     title: 'Industrial Contractor in Nandesari GIDC | Jay Ambe',
+    kicker: 'Civil Contractor for Running Chemical Plants in Nandesari GIDC',
     description: 'Industrial contractor based in Nandesari, Vadodara. Piping, steel, civil and maintenance for chemical plants in Nandesari GIDC since 1996.',
     headline: 'Nandesari Is Our Home Ground',
     intro: 'Jay Ambe Engineering Works was founded in Nandesari in 1996. We know the estate, its plants and the way they work.',
@@ -126,7 +128,8 @@ export const locationPages: LocationPage[] = [
   {
     slug: 'dahej',
     name: 'Dahej',
-    title: 'Industrial Contractor in Dahej, Bharuch | Jay Ambe',
+    title: 'Industrial Construction Company in Dahej | Jay Ambe',
+    kicker: 'Industrial Construction Company in Dahej, Bharuch',
     description: 'Industrial construction, piping and maintenance for plants in Dahej, Bharuch. Currently working at Gulbrandsen Chemicals, Dahej.',
     headline: 'Building in Dahej',
     intro: 'We’re currently working at Gulbrandsen Chemicals’ Dahej site, after 15 years with them at Akalbara.',
@@ -136,7 +139,7 @@ export const locationPages: LocationPage[] = [
   {
     slug: 'padra',
     name: 'Padra & Umraya',
-    title: 'Industrial Contractor in Padra & Umraya | Jay Ambe',
+    title: 'Industrial Contractor in Padra, Umraya & Luna | Jay Ambe',
     description: 'Civil, piping and plant work for industries in Padra, Umraya, Luna and Kanjat near Vadodara. Clients include Huntsman and Amoli Organics.',
     headline: 'Trusted Around Padra',
     intro: 'The Padra belt is home to several of our long-standing clients, from Umraya to Luna and Kanjat.',
@@ -205,7 +208,8 @@ export const locationPages: LocationPage[] = [
   {
     slug: 'bharuch',
     name: 'Bharuch',
-    title: 'Industrial Construction Contractor in Bharuch | Jay Ambe',
+    title: 'Industrial Civil Contractor in Bharuch | Jay Ambe',
+    kicker: 'Industrial Civil Contractor in Bharuch District',
     description: 'Industrial civil, steel, piping and plant construction in Bharuch district, from a Vadodara contractor working in Dahej today for Gulbrandsen Chemicals.',
     headline: 'Industrial Construction Across Bharuch District',
     intro: 'Bharuch district holds some of Gujarat’s biggest chemical belts, from Dahej on the coast to Ankleshwar and Jhagadia. We are working in the district now, at Gulbrandsen Chemicals’ Dahej site, and mobilise our own crew from Vadodara along NH48.',
@@ -216,7 +220,8 @@ export const locationPages: LocationPage[] = [
   {
     slug: 'ankleshwar',
     name: 'Ankleshwar',
-    title: 'Industrial Contractor in Ankleshwar GIDC | Jay Ambe',
+    title: 'Industrial Construction Contractor in Ankleshwar | Jay Ambe',
+    kicker: 'Industrial Construction & Shutdown Contractor for Ankleshwar GIDC',
     description: 'Civil works, foundations, pipe racks, piping and shutdown support for chemical plants in Ankleshwar GIDC, from a Vadodara contractor since 1996.',
     headline: 'Civil and Plant Works for Ankleshwar’s Chemical Units',
     intro: 'Ankleshwar GIDC is one of Gujarat’s densest chemical estates. Its plants need the work we have done in Nandesari for 30 years: foundations, pipe racks, piping, dyke walls and expansions inside running units.',

@@ -55,9 +55,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'precast-compound-wall-vs-brick-wall',
-    title: 'Precast Compound Wall vs Brick Wall: Price & Speed Guide',
+    title: 'Precast Compound Wall vs Brick Wall: Cost & Speed Guide',
     description: 'Precast compound wall or brick wall for your factory or plot? Compare speed, quality, maintenance and what decides precast wall price per running foot.',
-    h1: 'Precast Compound Wall vs Brick Wall: Which Should You Choose?',
+    h1: 'Precast Compound Wall vs Brick Wall Cost in Gujarat: Which Should You Choose?',
     intro: 'A compound wall is often the first thing built on a new site, and the first thing that delays it. Here’s how precast compares with a traditional brick wall.',
     blocks: [
       { h: 'Speed', p: 'Precast panels are cast in a factory and installed on site, so there is no masonry, plastering or curing on your plot. A brick wall is built and cured on site, course by course.' },
@@ -96,9 +96,9 @@ export const guides: Guide[] = [
   },
   {
     slug: 'fire-fighting-system-factory-gujarat',
-    title: 'Fire Fighting System for Factories in Gujarat: A Guide',
+    title: 'Fire NOC & Fire Fighting System for Factories in Gujarat',
     description: 'Hydrants, sprinklers, fire water tanks and pump rooms for factories and warehouses in Gujarat. How to plan your fire system so the NOC doesn’t delay start-up.',
-    h1: 'Fire Fighting Systems for Factories and Warehouses in Gujarat',
+    h1: 'Fire NOC Requirements and Fire Fighting Systems for Factories in Gujarat',
     intro: 'A new plant can be fully built and still unable to start because the fire NOC is pending. Here’s what a typical industrial fire fighting system includes, and how to stop it delaying your project.',
     blocks: [
       { h: 'What a typical system includes', list: ['Fire water storage tank', 'Fire pump house with pumps and piping', 'Hydrant ring main around the buildings', 'Hydrant points and hose reels', 'Sprinkler systems, where required', 'Testing and documentation'] },
@@ -327,9 +327,9 @@ guides.push({
 guides.push(
   {
     slug: 'rcc-road-construction-cost-factors',
-    title: 'RCC Road Construction Cost in Gujarat: What Decides It',
+    title: 'RCC Road Construction Rate per Sq Ft: What Decides It',
     description: 'What decides RCC road construction cost for factories and plants in Gujarat: traffic loads, thickness, sub-grade, base, joints, drainage and area.',
-    h1: 'RCC Road Construction Cost for Factories: What Really Decides the Price',
+    h1: 'RCC Road Construction Rate per Sq Ft for Industrial Sites in Gujarat: What Decides It',
     intro: 'Two quotes for the same plant road can differ widely, and the cheaper one is not always the better deal. The price of an RCC road is decided by a handful of design choices, most of them below the surface. Here is what they are, and how to compare quotes fairly.',
     blocks: [
       { h: '1. The heaviest vehicle', p: 'A road for cars, a road for forklifts and a road for loaded trailers and tankers need different slab thickness and base. Design for the heaviest vehicle that will regularly use it, not the average.' },
@@ -391,9 +391,9 @@ guides.push(
   },
   {
     slug: 'machine-foundation-construction-guide',
-    title: 'Machine Foundation Construction: What to Check First',
+    title: 'Heavy Machinery RCC Foundation Checklist | Jay Ambe',
     description: 'How to get machine and equipment foundations right first time: final vendor drawings, anchor bolt templates, levels, concrete, curing and grouting.',
-    h1: 'Machine Foundation Construction: How to Get It Right First Time',
+    h1: 'Heavy Machinery RCC Foundation Checklist: Get It Right First Time',
     intro: 'When a machine does not fit its foundation, the job stops while concrete is broken and redone. Almost every case comes from a few avoidable mistakes. Here is what to check before, during and after the pour.',
     blocks: [
       { h: '1. Use the final vendor drawing', p: 'Foundations must be built to the final, approved drawing from the equipment vendor, not a preliminary one. Confirm the revision before work starts.' },
@@ -475,9 +475,9 @@ guides.push(
   },
   {
     slug: 'expanding-running-plant-guide',
-    title: 'Expanding a Running Plant Without Stopping Production',
+    title: 'Factory Expansion Without Stopping Production: A Guide',
     description: 'How to build a new unit or expansion inside a running plant: underground services, tie-in planning, safe lifting, permits and one contractor.',
-    h1: 'How to Expand a Running Plant Without Stopping Production',
+    h1: 'Factory Expansion Without Stopping Production: How to Expand a Running Plant in Gujarat',
     intro: 'A brownfield expansion has to rise beside a plant that must keep producing. Tight space, old underground services and live equipment make it harder than building on an empty plot. These are the steps that keep production and the schedule safe.',
     blocks: [
       { h: '1. Map what is underground', p: 'Old plants have pipes and cables nobody has drawn. Locate them before any excavation; hand-dig near live services.' },
@@ -707,8 +707,56 @@ guides.push(
   },
 );
 
+// ---------- procurement guides (21 Dec 2026): report keywords "difference between epc and civil contractor", "civil contractor boq checklist" ----------
+guides.push(
+  {
+    slug: 'epc-contractor-vs-civil-contractor',
+    title: 'EPC Contractor vs Civil Contractor: The Difference',
+    description: 'EPC contractor or civil contractor for your factory? What each is responsible for, how risk and coordination differ, and which suits your industrial project.',
+    h1: 'EPC Contractor vs Civil Contractor: What Is the Difference?',
+    intro: 'Plant owners often ask whether they need an EPC contractor or a civil contractor. The difference is how much of the job one company is responsible for, and therefore who manages the gaps between trades.',
+    blocks: [
+      { h: 'A civil contractor', p: 'Builds the civil part of the job to someone else’s design: excavation, foundations, RCC, floors, roads and drains. Steel, piping, equipment and fire fighting go to other contractors, and the owner or a consultant coordinates them.' },
+      { h: 'An EPC contractor', p: 'EPC stands for Engineering, Procurement and Construction. One company takes responsibility for the design input, buying the material and building the whole defined scope, usually under one contract and one schedule.' },
+      { h: 'Where the difference shows', list: ['Who answers when civil and steel do not match', 'Who chases late material', 'How many contracts and bills you manage', 'Who owns the overall schedule'] },
+      { h: 'A middle path', p: 'Many industrial owners use one contractor for all construction trades (civil, steel, piping, mechanical and fire fighting) while their own consultants keep the design. That removes the gaps between trades without giving up design control.' },
+      { h: 'Which suits you', p: 'Clear scope and a fixed deadline usually suit EPC or one multi-trade contract. Evolving scope or small jobs inside running plants often suit item-rate civil work. Our turnkey vs item-rate guide covers the contract side.' },
+    ],
+    faqs: [
+      { q: 'Is EPC more expensive than hiring separate contractors?', a: 'Not necessarily. The quote may look higher, but coordination delays and rework between separate contractors often cost more.' },
+      { q: 'Do you work as EPC or as a civil contractor?', a: 'Both. We take EPC and turnkey jobs, and civil or item-rate work, with our own crew for every trade.' },
+    ],
+    services: ['epc', 'civil-works', 'industrial-construction'],
+    updated: '2026-12-21',
+  },
+  {
+    slug: 'factory-civil-boq-checklist',
+    title: 'Civil BOQ Checklist for Factory Construction',
+    description: 'Civil BOQ checklist for factory construction in India: earthwork, PCC, RCC, steel, formwork, floors, roads, drains, walls and the items quotes often leave out.',
+    h1: 'Civil BOQ Checklist for Factory Construction: What Every Bill of Quantities Should Cover',
+    intro: 'A bill of quantities (BOQ) is how industrial buyers compare contractors fairly: same items, same units, different rates. A BOQ that misses items invites extra claims later. Use this checklist to make sure the civil BOQ for your factory is complete before you send it out.',
+    blocks: [
+      { h: '1. Earthwork', list: ['Excavation by depth range, in cubic metres', 'Backfilling and compaction in layers', 'Disposal of surplus earth', 'Dewatering, if expected'] },
+      { h: '2. Concrete and reinforcement', list: ['PCC below foundations and floors', 'RCC by member (footings, columns, beams, slabs, pedestals) and grade', 'Reinforcement steel by weight', 'Formwork, by area, by member type'] },
+      { h: '3. Foundations for equipment and steel', list: ['Machine and equipment foundations', 'Anchor bolts, sleeves and pockets', 'Grouting after alignment', 'Tank foundations and ring beams'] },
+      { h: '4. Floors', list: ['Sub-base and base layers', 'Floor slab by thickness and grade', 'Joint cutting and sealing', 'Surface finish'] },
+      { h: '5. Site works', list: ['Internal roads and yards', 'Storm water drains, chambers and culverts', 'Cable and pipe trenches', 'Compound wall and gate foundations'] },
+      { h: '6. Items often left out', list: ['Sleeves and crossings for future pipes and cables', 'Curing', 'Testing (cubes, other tests your consultant specifies)', 'Temporary works and site facilities', 'Making good after other trades'] },
+      { h: 'How to use it', p: 'Send the same BOQ to every bidder, ask them to quote every line, and compare line by line. We quote item by item against your BOQ, or prepare an itemised quote after a free site visit.' },
+    ],
+    faqs: [
+      { q: 'Should the BOQ be measured or lump sum?', a: 'For civil work, measured items (m³, m², kg) make comparison and billing fair. Our daily progress report records measured work every day.' },
+      { q: 'Can you quote against our BOQ?', a: 'Yes. Send the BOQ and drawings and we quote every line.' },
+    ],
+    services: ['civil-works', 'factory-construction', 'pre-construction'],
+    updated: '2026-12-21',
+  },
+);
+
 // ---------- quick answers: direct 50–80 word answers shown first on each guide ----------
 const ANSWERS: Record<string, string> = {
+  'epc-contractor-vs-civil-contractor': 'A civil contractor builds only the civil work (excavation, foundations, RCC, floors, roads, drains) to someone else’s design, while other contractors do steel, piping and equipment. An EPC contractor takes responsibility for engineering input, procurement and construction of the whole scope under one contract. The real difference is who manages the gaps between trades and owns the overall schedule.',
+  'factory-civil-boq-checklist': 'A complete civil BOQ for factory construction covers earthwork by depth, PCC and RCC by member and grade, reinforcement by weight, formwork, equipment foundations with anchor bolts and grouting, floors with base layers and joints, roads, drains, trenches and the compound wall, plus items quotes often skip: sleeves for future services, curing, testing, temporary works and making good.',
   'industrial-plot-checklist-before-buying': 'Before buying an industrial plot near Vadodara, check heavy-vehicle access, plot levels against the road, ground conditions, drainage and outfall, power and water supply, shape and usable area after setbacks, room to expand, whether the estate suits your industry, old structures or buried services, and the boundary. Each one changes construction cost and time. A contractor’s site visit before you buy can spot them.',
   'approvals-to-start-a-factory-in-gujarat': 'A new factory in Gujarat usually needs plot allotment or land-use clearance, building plan approval, pollution control consents where the industry requires them, a fire NOC, factory plan approval and licence, an electricity connection, and GST and Udyam registration. Architects and consultants handle most approvals; the contractor builds to approved drawings and installs the systems inspections check. Confirm requirements for your industry with your consultant.',
   'factory-plot-layout-planning': 'Plan a factory plot by following the material flow from arrival to dispatch, then fixing the gate, truck turning and loading areas, the building position with setbacks and expansion room, grouped utilities and the fire water tank, safe storage for hazardous material, site levels and drainage, and separate routes for people and trucks. Fix the boundary early; the layout is almost permanent once foundations are cast.',
